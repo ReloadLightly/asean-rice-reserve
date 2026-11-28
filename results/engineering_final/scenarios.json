@@ -1,0 +1,902 @@
+{
+  "validation": [
+    {
+      "seed": 1000000000,
+      "regime": "localized",
+      "losses": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "forecasts": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "seed": 1000000001,
+      "regime": "localized",
+      "losses": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "forecasts": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "seed": 1000000002,
+      "regime": "localized",
+      "losses": [
+        6.0,
+        0.0,
+        0.0
+      ],
+      "forecasts": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "seed": 1000000003,
+      "regime": "localized",
+      "losses": [
+        0.0,
+        0.0,
+        6.0
+      ],
+      "forecasts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": 1000000004,
+      "regime": "localized",
+      "losses": [
+        0.0,
+        0.0,
+        6.0
+      ],
+      "forecasts": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "seed": 1000000005,
+      "regime": "localized",
+      "losses": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "forecasts": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "seed": 1000000006,
+      "regime": "localized",
+      "losses": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "forecasts": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "seed": 1000000007,
+      "regime": "localized",
+      "losses": [
+        6.0,
+        0.0,
+        0.0
+      ],
+      "forecasts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": 1000000008,
+      "regime": "localized",
+      "losses": [
+        0.0,
+        6.0,
+        0.0
+      ],
+      "forecasts": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "seed": 1000000009,
+      "regime": "localized",
+      "losses": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "forecasts": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": 1000000010,
+      "regime": "localized",
+      "losses": [
+        6.0,
+        0.0,
+        0.0
+      ],
+      "forecasts": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": 1000000011,
+      "regime": "localized",
+      "losses": [
+        6.0,
+        0.0,
+        0.0
+      ],
+      "forecasts": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": 1000000012,
+      "regime": "localized",
+      "losses": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "forecasts": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "seed": 1000000013,
+      "regime": "localized",
+      "losses": [
+        0.0,
+        6.0,
+        0.0
+      ],
+      "forecasts": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": 1000000014,
+      "regime": "localized",
+      "losses": [
+        6.0,
+        0.0,
+        0.0
+      ],
+      "forecasts": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": 1000000015,
+      "regime": "localized",
+      "losses": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "forecasts": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": 1100000000,
+      "regime": "correlated",
+      "losses": [
+        10.0,
+        10.0,
+        6.0
+      ],
+      "forecasts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "seed": 1100000001,
+      "regime": "correlated",
+      "losses": [
+        10.0,
+        6.0,
+        0.0
+      ],
+      "forecasts": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "seed": 1100000002,
+      "regime": "correlated",
+      "losses": [
+        10.0,
+        10.0,
+        6.0
+      ],
+      "forecasts": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "seed": 1100000003,
+      "regime": "correlated",
+      "losses": [
+        10.0,
+        6.0,
+        10.0
+      ],
+      "forecasts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "seed": 1100000004,
+      "regime": "correlated",
+      "losses": [
+        6.0,
+        10.0,
+        6.0
+      ],
+      "forecasts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "seed": 1100000005,
+      "regime": "correlated",
+      "losses": [
+        10.0,
+        6.0,
+        6.0
+      ],
+      "forecasts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "seed": 1100000006,
+      "regime": "correlated",
+      "losses": [
+        6.0,
+        6.0,
+        0.0
+      ],
+      "forecasts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "seed": 1100000007,
+      "regime": "correlated",
+      "losses": [
+        6.0,
+        6.0,
+        0.0
+      ],
+      "forecasts": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "seed": 1100000008,
+      "regime": "correlated",
+      "losses": [
+        6.0,
+        10.0,
+        6.0
+      ],
+      "forecasts": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "seed": 1100000009,
+      "regime": "correlated",
+      "losses": [
+        10.0,
+        6.0,
+        10.0
+      ],
+      "forecasts": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "seed": 1100000010,
+      "regime": "correlated",
+      "losses": [
+        10.0,
+        0.0,
+        6.0
+      ],
+      "forecasts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "seed": 1100000011,
+      "regime": "correlated",
+      "losses": [
+        6.0,
+        6.0,
+        6.0
+      ],
+      "forecasts": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "seed": 1100000012,
+      "regime": "correlated",
+      "losses": [
+        10.0,
+        0.0,
+        6.0
+      ],
+      "forecasts": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "seed": 1100000013,
+      "regime": "correlated",
+      "losses": [
+        6.0,
+        6.0,
+        0.0
+      ],
+      "forecasts": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "seed": 1100000014,
+      "regime": "correlated",
+      "losses": [
+        0.0,
+        6.0,
+        10.0
+      ],
+      "forecasts": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "seed": 1100000015,
+      "regime": "correlated",
+      "losses": [
+        10.0,
+        10.0,
+        0.0
+      ],
+      "forecasts": [
+        0,
+        1,
+        1
+      ]
+    }
+  ],
+  "evaluation": [
+    {
+      "seed": 2000000000,
+      "regime": "localized",
+      "losses": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "forecasts": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "seed": 2000000001,
+      "regime": "localized",
+      "losses": [
+        0.0,
+        0.0,
+        6.0
+      ],
+      "forecasts": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "seed": 2000000002,
+      "regime": "localized",
+      "losses": [
+        0.0,
+        0.0,
+        6.0
+      ],
+      "forecasts": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "seed": 2000000003,
+      "regime": "localized",
+      "losses": [
+        6.0,
+        0.0,
+        0.0
+      ],
+      "forecasts": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": 2000000004,
+      "regime": "localized",
+      "losses": [
+        6.0,
+        0.0,
+        0.0
+      ],
+      "forecasts": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "seed": 2000000005,
+      "regime": "localized",
+      "losses": [
+        10.0,
+        0.0,
+        0.0
+      ],
+      "forecasts": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "seed": 2000000006,
+      "regime": "localized",
+      "losses": [
+        0.0,
+        6.0,
+        0.0
+      ],
+      "forecasts": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "seed": 2000000007,
+      "regime": "localized",
+      "losses": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "forecasts": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "seed": 2000000008,
+      "regime": "localized",
+      "losses": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "forecasts": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "seed": 2000000009,
+      "regime": "localized",
+      "losses": [
+        0.0,
+        0.0,
+        6.0
+      ],
+      "forecasts": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "seed": 2000000010,
+      "regime": "localized",
+      "losses": [
+        10.0,
+        0.0,
+        0.0
+      ],
+      "forecasts": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": 2000000011,
+      "regime": "localized",
+      "losses": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "forecasts": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "seed": 2000000012,
+      "regime": "localized",
+      "losses": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "forecasts": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "seed": 2000000013,
+      "regime": "localized",
+      "losses": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "forecasts": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "seed": 2000000014,
+      "regime": "localized",
+      "losses": [
+        0.0,
+        0.0,
+        10.0
+      ],
+      "forecasts": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "seed": 2000000015,
+      "regime": "localized",
+      "losses": [
+        10.0,
+        0.0,
+        0.0
+      ],
+      "forecasts": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": 2100000000,
+      "regime": "correlated",
+      "losses": [
+        6.0,
+        0.0,
+        6.0
+      ],
+      "forecasts": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": 2100000001,
+      "regime": "correlated",
+      "losses": [
+        6.0,
+        10.0,
+        10.0
+      ],
+      "forecasts": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "seed": 2100000002,
+      "regime": "correlated",
+      "losses": [
+        6.0,
+        10.0,
+        0.0
+      ],
+      "forecasts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "seed": 2100000003,
+      "regime": "correlated",
+      "losses": [
+        10.0,
+        10.0,
+        10.0
+      ],
+      "forecasts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "seed": 2100000004,
+      "regime": "correlated",
+      "losses": [
+        6.0,
+        6.0,
+        6.0
+      ],
+      "forecasts": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "seed": 2100000005,
+      "regime": "correlated",
+      "losses": [
+        6.0,
+        6.0,
+        0.0
+      ],
+      "forecasts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": 2100000006,
+      "regime": "correlated",
+      "losses": [
+        0.0,
+        10.0,
+        6.0
+      ],
+      "forecasts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "seed": 2100000007,
+      "regime": "correlated",
+      "losses": [
+        0.0,
+        6.0,
+        10.0
+      ],
+      "forecasts": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "seed": 2100000008,
+      "regime": "correlated",
+      "losses": [
+        10.0,
+        10.0,
+        10.0
+      ],
+      "forecasts": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "seed": 2100000009,
+      "regime": "correlated",
+      "losses": [
+        10.0,
+        10.0,
+        6.0
+      ],
+      "forecasts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "seed": 2100000010,
+      "regime": "correlated",
+      "losses": [
+        6.0,
+        6.0,
+        0.0
+      ],
+      "forecasts": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": 2100000011,
+      "regime": "correlated",
+      "losses": [
+        6.0,
+        6.0,
+        0.0
+      ],
+      "forecasts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": 2100000012,
+      "regime": "correlated",
+      "losses": [
+        0.0,
+        10.0,
+        6.0
+      ],
+      "forecasts": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "seed": 2100000013,
+      "regime": "correlated",
+      "losses": [
+        6.0,
+        10.0,
+        0.0
+      ],
+      "forecasts": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": 2100000014,
+      "regime": "correlated",
+      "losses": [
+        6.0,
+        6.0,
+        10.0
+      ],
+      "forecasts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "seed": 2100000015,
+      "regime": "correlated",
+      "losses": [
+        6.0,
+        10.0,
+        10.0
+      ],
+      "forecasts": [
+        1,
+        1,
+        0
+      ]
+    }
+  ]
+}

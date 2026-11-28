@@ -1,0 +1,1018 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1073.290183pt" height="773.845278pt" viewBox="0 0 1073.290183 773.845278" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-28T08:49:12.164340</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 773.845278 
+L 1073.290183 773.845278 
+L 1073.290183 0 
+L 0 0 
+z
+" style="fill: #0b1120"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 59.847195 379.132 
+L 320.071195 379.132 
+L 320.071195 118.908 
+L 59.847195 118.908 
+z
+" style="fill: #111c30"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="text_1">
+    <text style="fill: #9eafc8; font: 11px 'DejaVu Sans'" transform="translate(157.349351 247.245013)">No advance</text>
+    <text style="fill: #9eafc8; font: 11px 'DejaVu Sans'" transform="translate(151.922398 262.070092)">commitments</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #59b7ff; font: 700 12px 'DejaVu Sans'" transform="translate(16.318125 286.37375) rotate(-90)">SPOT ONLY</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #e5edf7; font: 700 12px 'DejaVu Sans'" transform="translate(59.847195 83.906)">1  Binding commitments</text>
+    <text style="fill: #e5edf7; font: 700 12px 'DejaVu Sans'" transform="translate(59.847195 102.908)">Before harvest · forecasts are private</text>
+   </g>
+   <g id="patch_3">
+    <path d="M 111.891995 203.4808 
+C 118.448155 203.4808 124.736674 200.87601 129.37258 196.240105 
+C 134.008485 191.604199 136.613275 185.31568 136.613275 178.75952 
+C 136.613275 172.20336 134.008485 165.914841 129.37258 161.278935 
+C 124.736674 156.64303 118.448155 154.03824 111.891995 154.03824 
+C 105.335835 154.03824 99.047316 156.64303 94.41141 161.278935 
+C 89.775505 165.914841 87.170715 172.20336 87.170715 178.75952 
+C 87.170715 185.31568 89.775505 191.604199 94.41141 196.240105 
+C 99.047316 200.87601 105.335835 203.4808 111.891995 203.4808 
+z
+" clip-path="url(#p6b8eda71e9)" style="fill: #0b1120; stroke: #59b7ff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 268.026395 203.4808 
+C 274.582555 203.4808 280.871074 200.87601 285.50698 196.240105 
+C 290.142885 191.604199 292.747675 185.31568 292.747675 178.75952 
+C 292.747675 172.20336 290.142885 165.914841 285.50698 161.278935 
+C 280.871074 156.64303 274.582555 154.03824 268.026395 154.03824 
+C 261.470235 154.03824 255.181716 156.64303 250.54581 161.278935 
+C 245.909905 165.914841 243.305115 172.20336 243.305115 178.75952 
+C 243.305115 185.31568 245.909905 191.604199 250.54581 196.240105 
+C 255.181716 200.87601 261.470235 203.4808 268.026395 203.4808 
+z
+" clip-path="url(#p6b8eda71e9)" style="fill: #0b1120; stroke: #59b7ff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 189.959195 344.00176 
+C 196.515355 344.00176 202.803874 341.39697 207.43978 336.761065 
+C 212.075685 332.125159 214.680475 325.83664 214.680475 319.28048 
+C 214.680475 312.72432 212.075685 306.435801 207.43978 301.799895 
+C 202.803874 297.16399 196.515355 294.5592 189.959195 294.5592 
+C 183.403035 294.5592 177.114516 297.16399 172.47861 301.799895 
+C 167.842705 306.435801 165.237915 312.72432 165.237915 319.28048 
+C 165.237915 325.83664 167.842705 332.125159 172.47861 336.761065 
+C 177.114516 341.39697 183.403035 344.00176 189.959195 344.00176 
+z
+" clip-path="url(#p6b8eda71e9)" style="fill: #0b1120; stroke: #59b7ff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_4">
+    <text style="fill: #e5edf7; font: 700 12px 'DejaVu Sans'; text-anchor: middle" x="111.891995" y="182.07077" transform="rotate(-0 111.891995 182.07077)">IDN</text>
+   </g>
+   <g id="text_5">
+    <g id="patch_6">
+     <path d="M 84.303479 145.9204 
+L 139.480511 145.9204 
+L 139.480511 133.294463 
+L 84.303479 133.294463 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #e5edf7; font: 11px 'DejaVu Sans'; text-anchor: middle" x="111.891995" y="142.642744" transform="rotate(-0 111.891995 142.642744)">Indonesia</text>
+   </g>
+   <g id="text_6">
+    <g id="patch_7">
+     <path d="M 74.883612 237.468773 
+L 148.900378 237.468773 
+L 148.900378 211.55864 
+L 74.883612 211.55864 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #9eafc8; font: 10.3px 'DejaVu Sans'" transform="translate(89.448456 220.415031)">Stock 12</text>
+    <text style="fill: #9eafc8; font: 10.3px 'DejaVu Sans'" transform="translate(75.913612 234.296695)">Forecast: safe</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #e5edf7; font: 700 12px 'DejaVu Sans'; text-anchor: middle" x="268.026395" y="182.07077" transform="rotate(-0 268.026395 182.07077)">PHL</text>
+   </g>
+   <g id="text_8">
+    <g id="patch_8">
+     <path d="M 237.404286 145.9204 
+L 298.648504 145.9204 
+L 298.648504 133.294463 
+L 237.404286 133.294463 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #e5edf7; font: 11px 'DejaVu Sans'; text-anchor: middle" x="268.026395" y="142.642744" transform="rotate(-0 268.026395 142.642744)">Philippines</text>
+   </g>
+   <g id="text_9">
+    <g id="patch_9">
+     <path d="M 231.018012 237.468773 
+L 305.034778 237.468773 
+L 305.034778 211.55864 
+L 231.018012 211.55864 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #9eafc8; font: 10.3px 'DejaVu Sans'" transform="translate(245.582856 220.415031)">Stock 12</text>
+    <text style="fill: #9eafc8; font: 10.3px 'DejaVu Sans'" transform="translate(232.048012 234.296695)">Forecast: safe</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #e5edf7; font: 700 12px 'DejaVu Sans'; text-anchor: middle" x="189.959195" y="322.59173" transform="rotate(-0 189.959195 322.59173)">THA</text>
+   </g>
+   <g id="text_11">
+    <g id="patch_10">
+     <path d="M 165.350133 286.44136 
+L 214.568258 286.44136 
+L 214.568258 273.815423 
+L 165.350133 273.815423 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #e5edf7; font: 11px 'DejaVu Sans'; text-anchor: middle" x="189.959195" y="283.163704" transform="rotate(-0 189.959195 283.163704)">Thailand</text>
+   </g>
+   <g id="text_12">
+    <g id="patch_11">
+     <path d="M 154.558578 377.989733 
+L 225.359812 377.989733 
+L 225.359812 352.0796 
+L 154.558578 352.0796 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #9eafc8; font: 10.3px 'DejaVu Sans'" transform="translate(167.515656 360.935991)">Stock 15</text>
+    <text style="fill: #9eafc8; font: 10.3px 'DejaVu Sans'" transform="translate(155.588578 374.817655)">Forecast: risk</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_12">
+    <path d="M 408.937439 379.132 
+L 669.161439 379.132 
+L 669.161439 118.908 
+L 408.937439 118.908 
+z
+" style="fill: #111c30"/>
+   </g>
+   <g id="matplotlib.axis_3"/>
+   <g id="matplotlib.axis_4"/>
+   <g id="text_13">
+    <text style="fill: #9eafc8; font: 11px 'DejaVu Sans'" transform="translate(499.987408 247.245013)">Same realized</text>
+    <text style="fill: #9eafc8; font: 11px 'DejaVu Sans'" transform="translate(508.872486 262.070092)">shock path</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #e5edf7; font: 700 12px 'DejaVu Sans'" transform="translate(408.937439 83.99975)">2  Realized harvest shock</text>
+    <text style="fill: #e5edf7; font: 700 12px 'DejaVu Sans'" transform="translate(408.937439 102.908)">Harvests become public in both treatments</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 460.982239 203.4808 
+C 467.538399 203.4808 473.826918 200.87601 478.462824 196.240105 
+C 483.098729 191.604199 485.703519 185.31568 485.703519 178.75952 
+C 485.703519 172.20336 483.098729 165.914841 478.462824 161.278935 
+C 473.826918 156.64303 467.538399 154.03824 460.982239 154.03824 
+C 454.426079 154.03824 448.137559 156.64303 443.501654 161.278935 
+C 438.865749 165.914841 436.260959 172.20336 436.260959 178.75952 
+C 436.260959 185.31568 438.865749 191.604199 443.501654 196.240105 
+C 448.137559 200.87601 454.426079 203.4808 460.982239 203.4808 
+z
+" clip-path="url(#p08b789b1c6)" style="fill: #0b1120; stroke: #59b7ff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 617.116639 203.4808 
+C 623.672799 203.4808 629.961318 200.87601 634.597224 196.240105 
+C 639.233129 191.604199 641.837919 185.31568 641.837919 178.75952 
+C 641.837919 172.20336 639.233129 165.914841 634.597224 161.278935 
+C 629.961318 156.64303 623.672799 154.03824 617.116639 154.03824 
+C 610.560479 154.03824 604.271959 156.64303 599.636054 161.278935 
+C 595.000149 165.914841 592.395359 172.20336 592.395359 178.75952 
+C 592.395359 185.31568 595.000149 191.604199 599.636054 196.240105 
+C 604.271959 200.87601 610.560479 203.4808 617.116639 203.4808 
+z
+" clip-path="url(#p08b789b1c6)" style="fill: #0b1120; stroke: #59b7ff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 539.049439 344.00176 
+C 545.605599 344.00176 551.894118 341.39697 556.530024 336.761065 
+C 561.165929 332.125159 563.770719 325.83664 563.770719 319.28048 
+C 563.770719 312.72432 561.165929 306.435801 556.530024 301.799895 
+C 551.894118 297.16399 545.605599 294.5592 539.049439 294.5592 
+C 532.493279 294.5592 526.204759 297.16399 521.568854 301.799895 
+C 516.932949 306.435801 514.328159 312.72432 514.328159 319.28048 
+C 514.328159 325.83664 516.932949 332.125159 521.568854 336.761065 
+C 526.204759 341.39697 532.493279 344.00176 539.049439 344.00176 
+z
+" clip-path="url(#p08b789b1c6)" style="fill: #0b1120; stroke: #fb9a8c; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_15">
+    <text style="fill: #e5edf7; font: 700 12px 'DejaVu Sans'; text-anchor: middle" x="460.982239" y="182.07077" transform="rotate(-0 460.982239 182.07077)">IDN</text>
+   </g>
+   <g id="text_16">
+    <g id="patch_16">
+     <path d="M 433.393723 145.9204 
+L 488.570755 145.9204 
+L 488.570755 133.294463 
+L 433.393723 133.294463 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #e5edf7; font: 11px 'DejaVu Sans'; text-anchor: middle" x="460.982239" y="142.642744" transform="rotate(-0 460.982239 142.642744)">Indonesia</text>
+   </g>
+   <g id="text_17">
+    <g id="patch_17">
+     <path d="M 431.697247 237.468773 
+L 490.267231 237.468773 
+L 490.267231 211.55864 
+L 431.697247 211.55864 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #9eafc8; font: 10.3px 'DejaVu Sans'" transform="translate(432.727247 220.415031)">Harvest 12</text>
+    <text style="fill: #9eafc8; font: 10.3px 'DejaVu Sans'" transform="translate(444.772614 234.296695)">Loss 0</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #e5edf7; font: 700 12px 'DejaVu Sans'; text-anchor: middle" x="617.116639" y="182.07077" transform="rotate(-0 617.116639 182.07077)">PHL</text>
+   </g>
+   <g id="text_19">
+    <g id="patch_18">
+     <path d="M 586.49453 145.9204 
+L 647.738748 145.9204 
+L 647.738748 133.294463 
+L 586.49453 133.294463 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #e5edf7; font: 11px 'DejaVu Sans'; text-anchor: middle" x="617.116639" y="142.642744" transform="rotate(-0 617.116639 142.642744)">Philippines</text>
+   </g>
+   <g id="text_20">
+    <g id="patch_19">
+     <path d="M 587.831647 237.468773 
+L 646.401631 237.468773 
+L 646.401631 211.55864 
+L 587.831647 211.55864 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #9eafc8; font: 10.3px 'DejaVu Sans'" transform="translate(588.861647 220.415031)">Harvest 12</text>
+    <text style="fill: #9eafc8; font: 10.3px 'DejaVu Sans'" transform="translate(600.907014 234.296695)">Loss 0</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #e5edf7; font: 700 12px 'DejaVu Sans'; text-anchor: middle" x="539.049439" y="322.59173" transform="rotate(-0 539.049439 322.59173)">THA</text>
+   </g>
+   <g id="text_22">
+    <g id="patch_20">
+     <path d="M 514.440376 286.44136 
+L 563.658501 286.44136 
+L 563.658501 273.815423 
+L 514.440376 273.815423 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #e5edf7; font: 11px 'DejaVu Sans'; text-anchor: middle" x="539.049439" y="283.163704" transform="rotate(-0 539.049439 283.163704)">Thailand</text>
+   </g>
+   <g id="text_23">
+    <g id="patch_21">
+     <path d="M 513.041134 377.989733 
+L 565.057744 377.989733 
+L 565.057744 352.0796 
+L 513.041134 352.0796 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #9eafc8; font: 10.3px 'DejaVu Sans'" transform="translate(514.071134 360.935991)">Harvest 2</text>
+    <text style="fill: #9eafc8; font: 10.3px 'DejaVu Sans'" transform="translate(519.563126 374.817655)">Loss 10</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_22">
+    <path d="M 758.027683 379.132 
+L 1018.251683 379.132 
+L 1018.251683 118.908 
+L 758.027683 118.908 
+z
+" style="fill: #111c30"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 817.751047 211.883115 
+Q 832.006553 258.519439 862.63124 293.610268 
+" clip-path="url(#p681391ab42)" style="fill: none; stroke: #7dd3fc; stroke-width: 1.96; stroke-linecap: round"/>
+    <path d="M 860.946312 287.117116 
+L 862.63124 293.610268 
+L 856.425762 291.062319 
+z
+" clip-path="url(#p681391ab42)" style="fill: #7dd3fc; stroke: #7dd3fc; stroke-width: 1.96; stroke-linecap: round"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 880.461118 286.156885 
+Q 866.205613 239.520561 835.580926 204.429732 
+" clip-path="url(#p681391ab42)" style="fill: none; stroke: #7dd3fc; stroke-width: 1.96; stroke-linecap: round"/>
+    <path d="M 837.265854 210.922884 
+L 835.580926 204.429732 
+L 841.786404 206.977681 
+z
+" clip-path="url(#p681391ab42)" style="fill: #7dd3fc; stroke: #7dd3fc; stroke-width: 1.96; stroke-linecap: round"/>
+   </g>
+   <g id="matplotlib.axis_5"/>
+   <g id="matplotlib.axis_6"/>
+   <g id="text_24">
+    <text style="fill: #e5edf7; font: 700 11px 'DejaVu Sans'; text-anchor: middle" x="888.139683" y="389.54096" transform="rotate(-0 888.139683 389.54096)">Regional unmet: 7 kt</text>
+   </g>
+   <g id="text_25">
+    <text style="fill: #e5edf7; font: 700 12px 'DejaVu Sans'" transform="translate(758.027683 83.906)">3  Deliveries and shortages</text>
+    <text style="fill: #e5edf7; font: 700 12px 'DejaVu Sans'" transform="translate(758.027683 102.908)">Both markets arrive before domestic demand</text>
+   </g>
+   <g id="text_26">
+    <g id="patch_25">
+     <path d="M 828.242694 264.571362 
+L 838.605194 264.571362 
+L 838.605194 250.893237 
+L 828.242694 250.893237 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #e5edf7; font: 10px 'DejaVu Sans'; text-anchor: middle" x="833.423944" y="260.491675" transform="rotate(-0 833.423944 260.491675)">2</text>
+   </g>
+   <g id="text_27">
+    <g id="patch_26">
+     <path d="M 859.606972 247.146763 
+L 869.969472 247.146763 
+L 869.969472 233.468638 
+L 859.606972 233.468638 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #e5edf7; font: 10px 'DejaVu Sans'; text-anchor: middle" x="864.788222" y="243.067075" transform="rotate(-0 864.788222 243.067075)">2</text>
+   </g>
+   <g id="patch_27">
+    <path d="M 810.072483 203.4808 
+C 816.628643 203.4808 822.917162 200.87601 827.553068 196.240105 
+C 832.188973 191.604199 834.793763 185.31568 834.793763 178.75952 
+C 834.793763 172.20336 832.188973 165.914841 827.553068 161.278935 
+C 822.917162 156.64303 816.628643 154.03824 810.072483 154.03824 
+C 803.516323 154.03824 797.227803 156.64303 792.591898 161.278935 
+C 787.955993 165.914841 785.351203 172.20336 785.351203 178.75952 
+C 785.351203 185.31568 787.955993 191.604199 792.591898 196.240105 
+C 797.227803 200.87601 803.516323 203.4808 810.072483 203.4808 
+z
+" clip-path="url(#p681391ab42)" style="fill: #0b1120; stroke: #59b7ff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 966.206883 203.4808 
+C 972.763043 203.4808 979.051562 200.87601 983.687468 196.240105 
+C 988.323373 191.604199 990.928163 185.31568 990.928163 178.75952 
+C 990.928163 172.20336 988.323373 165.914841 983.687468 161.278935 
+C 979.051562 156.64303 972.763043 154.03824 966.206883 154.03824 
+C 959.650723 154.03824 953.362203 156.64303 948.726298 161.278935 
+C 944.090393 165.914841 941.485603 172.20336 941.485603 178.75952 
+C 941.485603 185.31568 944.090393 191.604199 948.726298 196.240105 
+C 953.362203 200.87601 959.650723 203.4808 966.206883 203.4808 
+z
+" clip-path="url(#p681391ab42)" style="fill: #0b1120; stroke: #59b7ff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 888.139683 344.00176 
+C 894.695843 344.00176 900.984362 341.39697 905.620268 336.761065 
+C 910.256173 332.125159 912.860963 325.83664 912.860963 319.28048 
+C 912.860963 312.72432 910.256173 306.435801 905.620268 301.799895 
+C 900.984362 297.16399 894.695843 294.5592 888.139683 294.5592 
+C 881.583523 294.5592 875.295003 297.16399 870.659098 301.799895 
+C 866.023193 306.435801 863.418403 312.72432 863.418403 319.28048 
+C 863.418403 325.83664 866.023193 332.125159 870.659098 336.761065 
+C 875.295003 341.39697 881.583523 344.00176 888.139683 344.00176 
+z
+" clip-path="url(#p681391ab42)" style="fill: #0b1120; stroke: #59b7ff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_28">
+    <text style="fill: #e5edf7; font: 700 12px 'DejaVu Sans'; text-anchor: middle" x="810.072483" y="182.07077" transform="rotate(-0 810.072483 182.07077)">IDN</text>
+   </g>
+   <g id="text_29">
+    <g id="patch_30">
+     <path d="M 782.483967 145.9204 
+L 837.660998 145.9204 
+L 837.660998 133.294463 
+L 782.483967 133.294463 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #e5edf7; font: 11px 'DejaVu Sans'; text-anchor: middle" x="810.072483" y="142.642744" transform="rotate(-0 810.072483 142.642744)">Indonesia</text>
+   </g>
+   <g id="text_30">
+    <g id="patch_31">
+     <path d="M 786.89185 223.587109 
+L 833.253116 223.587109 
+L 833.253116 211.55864 
+L 786.89185 211.55864 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #9eafc8; font: 10.3px 'DejaVu Sans'; text-anchor: middle" x="810.072483" y="220.415031" transform="rotate(-0 810.072483 220.415031)">Unmet 0</text>
+   </g>
+   <g id="text_31">
+    <text style="fill: #e5edf7; font: 700 12px 'DejaVu Sans'; text-anchor: middle" x="966.206883" y="182.07077" transform="rotate(-0 966.206883 182.07077)">PHL</text>
+   </g>
+   <g id="text_32">
+    <g id="patch_32">
+     <path d="M 935.584773 145.9204 
+L 996.828992 145.9204 
+L 996.828992 133.294463 
+L 935.584773 133.294463 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #e5edf7; font: 11px 'DejaVu Sans'; text-anchor: middle" x="966.206883" y="142.642744" transform="rotate(-0 966.206883 142.642744)">Philippines</text>
+   </g>
+   <g id="text_33">
+    <g id="patch_33">
+     <path d="M 943.02625 223.587109 
+L 989.387516 223.587109 
+L 989.387516 211.55864 
+L 943.02625 211.55864 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #9eafc8; font: 10.3px 'DejaVu Sans'; text-anchor: middle" x="966.206883" y="220.415031" transform="rotate(-0 966.206883 220.415031)">Unmet 0</text>
+   </g>
+   <g id="text_34">
+    <text style="fill: #e5edf7; font: 700 12px 'DejaVu Sans'; text-anchor: middle" x="888.139683" y="322.59173" transform="rotate(-0 888.139683 322.59173)">THA</text>
+   </g>
+   <g id="text_35">
+    <g id="patch_34">
+     <path d="M 863.53062 286.44136 
+L 912.748745 286.44136 
+L 912.748745 273.815423 
+L 863.53062 273.815423 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #e5edf7; font: 11px 'DejaVu Sans'; text-anchor: middle" x="888.139683" y="283.163704" transform="rotate(-0 888.139683 283.163704)">Thailand</text>
+   </g>
+   <g id="text_36">
+    <g id="patch_35">
+     <path d="M 864.95905 364.108069 
+L 911.320316 364.108069 
+L 911.320316 352.0796 
+L 864.95905 352.0796 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #fb9a8c; font: 10.3px 'DejaVu Sans'; text-anchor: middle" x="888.139683" y="360.935991" transform="rotate(-0 888.139683 360.935991)">Unmet 7</text>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="patch_36">
+    <path d="M 59.847195 704.412 
+L 320.071195 704.412 
+L 320.071195 444.188 
+L 59.847195 444.188 
+z
+" style="fill: #111c30"/>
+   </g>
+   <g id="patch_37">
+    <path d="M 247.919756 531.451164 
+Q 221.479243 570.12452 203.494305 610.999347 
+" clip-path="url(#p0d61ec73b5)" style="fill: none; stroke-dasharray: 7.252,3.136; stroke-dashoffset: 0; stroke: #59b7ff; stroke-width: 1.96; stroke-linecap: round"/>
+    <path d="M 208.656683 606.715674 
+L 203.494305 610.999347 
+L 203.164794 604.299241 
+z
+" clip-path="url(#p0d61ec73b5)" style="fill: #59b7ff; stroke-dasharray: 7.252,3.136; stroke-dashoffset: 0; stroke: #59b7ff; stroke-width: 1.96; stroke-linecap: round"/>
+   </g>
+   <g id="matplotlib.axis_7"/>
+   <g id="matplotlib.axis_8"/>
+   <g id="text_37">
+    <text style="fill: #7dd3fc; font: 700 12px 'DejaVu Sans'" transform="translate(16.318125 633.447812) rotate(-90)">ADVANCE + SPOT</text>
+   </g>
+   <g id="text_38">
+    <g id="patch_38">
+     <path d="M 216.841705 577.266929 
+L 227.204205 577.266929 
+L 227.204205 563.588804 
+L 216.841705 563.588804 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #e5edf7; font: 10px 'DejaVu Sans'; text-anchor: middle" x="222.022955" y="573.187242" transform="rotate(-0 222.022955 573.187242)">2</text>
+   </g>
+   <g id="patch_39">
+    <path d="M 111.891995 528.7608 
+C 118.448155 528.7608 124.736674 526.15601 129.37258 521.520105 
+C 134.008485 516.884199 136.613275 510.59568 136.613275 504.03952 
+C 136.613275 497.48336 134.008485 491.194841 129.37258 486.558935 
+C 124.736674 481.92303 118.448155 479.31824 111.891995 479.31824 
+C 105.335835 479.31824 99.047316 481.92303 94.41141 486.558935 
+C 89.775505 491.194841 87.170715 497.48336 87.170715 504.03952 
+C 87.170715 510.59568 89.775505 516.884199 94.41141 521.520105 
+C 99.047316 526.15601 105.335835 528.7608 111.891995 528.7608 
+z
+" clip-path="url(#p0d61ec73b5)" style="fill: #0b1120; stroke: #59b7ff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_40">
+    <path d="M 268.026395 528.7608 
+C 274.582555 528.7608 280.871074 526.15601 285.50698 521.520105 
+C 290.142885 516.884199 292.747675 510.59568 292.747675 504.03952 
+C 292.747675 497.48336 290.142885 491.194841 285.50698 486.558935 
+C 280.871074 481.92303 274.582555 479.31824 268.026395 479.31824 
+C 261.470235 479.31824 255.181716 481.92303 250.54581 486.558935 
+C 245.909905 491.194841 243.305115 497.48336 243.305115 504.03952 
+C 243.305115 510.59568 245.909905 516.884199 250.54581 521.520105 
+C 255.181716 526.15601 261.470235 528.7608 268.026395 528.7608 
+z
+" clip-path="url(#p0d61ec73b5)" style="fill: #0b1120; stroke: #59b7ff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_41">
+    <path d="M 189.959195 669.28176 
+C 196.515355 669.28176 202.803874 666.67697 207.43978 662.041065 
+C 212.075685 657.405159 214.680475 651.11664 214.680475 644.56048 
+C 214.680475 638.00432 212.075685 631.715801 207.43978 627.079895 
+C 202.803874 622.44399 196.515355 619.8392 189.959195 619.8392 
+C 183.403035 619.8392 177.114516 622.44399 172.47861 627.079895 
+C 167.842705 631.715801 165.237915 638.00432 165.237915 644.56048 
+C 165.237915 651.11664 167.842705 657.405159 172.47861 662.041065 
+C 177.114516 666.67697 183.403035 669.28176 189.959195 669.28176 
+z
+" clip-path="url(#p0d61ec73b5)" style="fill: #0b1120; stroke: #59b7ff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_39">
+    <text style="fill: #e5edf7; font: 700 12px 'DejaVu Sans'; text-anchor: middle" x="111.891995" y="507.35077" transform="rotate(-0 111.891995 507.35077)">IDN</text>
+   </g>
+   <g id="text_40">
+    <g id="patch_42">
+     <path d="M 84.303479 471.2004 
+L 139.480511 471.2004 
+L 139.480511 458.574462 
+L 84.303479 458.574462 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #e5edf7; font: 11px 'DejaVu Sans'; text-anchor: middle" x="111.891995" y="467.922744" transform="rotate(-0 111.891995 467.922744)">Indonesia</text>
+   </g>
+   <g id="text_41">
+    <g id="patch_43">
+     <path d="M 74.883612 562.748773 
+L 148.900378 562.748773 
+L 148.900378 536.83864 
+L 74.883612 536.83864 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #9eafc8; font: 10.3px 'DejaVu Sans'" transform="translate(89.448456 545.695031)">Stock 12</text>
+    <text style="fill: #9eafc8; font: 10.3px 'DejaVu Sans'" transform="translate(75.913612 559.576695)">Forecast: safe</text>
+   </g>
+   <g id="text_42">
+    <text style="fill: #e5edf7; font: 700 12px 'DejaVu Sans'; text-anchor: middle" x="268.026395" y="507.35077" transform="rotate(-0 268.026395 507.35077)">PHL</text>
+   </g>
+   <g id="text_43">
+    <g id="patch_44">
+     <path d="M 237.404286 471.2004 
+L 298.648504 471.2004 
+L 298.648504 458.574462 
+L 237.404286 458.574462 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #e5edf7; font: 11px 'DejaVu Sans'; text-anchor: middle" x="268.026395" y="467.922744" transform="rotate(-0 268.026395 467.922744)">Philippines</text>
+   </g>
+   <g id="text_44">
+    <g id="patch_45">
+     <path d="M 231.018012 562.748773 
+L 305.034778 562.748773 
+L 305.034778 536.83864 
+L 231.018012 536.83864 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #9eafc8; font: 10.3px 'DejaVu Sans'" transform="translate(245.582856 545.695031)">Stock 12</text>
+    <text style="fill: #9eafc8; font: 10.3px 'DejaVu Sans'" transform="translate(232.048012 559.576695)">Forecast: safe</text>
+   </g>
+   <g id="text_45">
+    <text style="fill: #e5edf7; font: 700 12px 'DejaVu Sans'; text-anchor: middle" x="189.959195" y="647.87173" transform="rotate(-0 189.959195 647.87173)">THA</text>
+   </g>
+   <g id="text_46">
+    <g id="patch_46">
+     <path d="M 165.350133 611.72136 
+L 214.568258 611.72136 
+L 214.568258 599.095423 
+L 165.350133 599.095423 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #e5edf7; font: 11px 'DejaVu Sans'; text-anchor: middle" x="189.959195" y="608.443704" transform="rotate(-0 189.959195 608.443704)">Thailand</text>
+   </g>
+   <g id="text_47">
+    <g id="patch_47">
+     <path d="M 154.558578 703.269733 
+L 225.359812 703.269733 
+L 225.359812 677.3596 
+L 154.558578 677.3596 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #9eafc8; font: 10.3px 'DejaVu Sans'" transform="translate(167.515656 686.215991)">Stock 15</text>
+    <text style="fill: #9eafc8; font: 10.3px 'DejaVu Sans'" transform="translate(155.588578 700.097655)">Forecast: risk</text>
+   </g>
+  </g>
+  <g id="axes_5">
+   <g id="patch_48">
+    <path d="M 408.937439 704.412 
+L 669.161439 704.412 
+L 669.161439 444.188 
+L 408.937439 444.188 
+z
+" style="fill: #111c30"/>
+   </g>
+   <g id="matplotlib.axis_9"/>
+   <g id="matplotlib.axis_10"/>
+   <g id="text_48">
+    <text style="fill: #9eafc8; font: 11px 'DejaVu Sans'" transform="translate(499.987408 572.525013)">Same realized</text>
+    <text style="fill: #9eafc8; font: 11px 'DejaVu Sans'" transform="translate(508.872486 587.350092)">shock path</text>
+   </g>
+   <g id="patch_49">
+    <path d="M 460.982239 528.7608 
+C 467.538399 528.7608 473.826918 526.15601 478.462824 521.520105 
+C 483.098729 516.884199 485.703519 510.59568 485.703519 504.03952 
+C 485.703519 497.48336 483.098729 491.194841 478.462824 486.558935 
+C 473.826918 481.92303 467.538399 479.31824 460.982239 479.31824 
+C 454.426079 479.31824 448.137559 481.92303 443.501654 486.558935 
+C 438.865749 491.194841 436.260959 497.48336 436.260959 504.03952 
+C 436.260959 510.59568 438.865749 516.884199 443.501654 521.520105 
+C 448.137559 526.15601 454.426079 528.7608 460.982239 528.7608 
+z
+" clip-path="url(#pc639ddad47)" style="fill: #0b1120; stroke: #59b7ff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_50">
+    <path d="M 617.116639 528.7608 
+C 623.672799 528.7608 629.961318 526.15601 634.597224 521.520105 
+C 639.233129 516.884199 641.837919 510.59568 641.837919 504.03952 
+C 641.837919 497.48336 639.233129 491.194841 634.597224 486.558935 
+C 629.961318 481.92303 623.672799 479.31824 617.116639 479.31824 
+C 610.560479 479.31824 604.271959 481.92303 599.636054 486.558935 
+C 595.000149 491.194841 592.395359 497.48336 592.395359 504.03952 
+C 592.395359 510.59568 595.000149 516.884199 599.636054 521.520105 
+C 604.271959 526.15601 610.560479 528.7608 617.116639 528.7608 
+z
+" clip-path="url(#pc639ddad47)" style="fill: #0b1120; stroke: #59b7ff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_51">
+    <path d="M 539.049439 669.28176 
+C 545.605599 669.28176 551.894118 666.67697 556.530024 662.041065 
+C 561.165929 657.405159 563.770719 651.11664 563.770719 644.56048 
+C 563.770719 638.00432 561.165929 631.715801 556.530024 627.079895 
+C 551.894118 622.44399 545.605599 619.8392 539.049439 619.8392 
+C 532.493279 619.8392 526.204759 622.44399 521.568854 627.079895 
+C 516.932949 631.715801 514.328159 638.00432 514.328159 644.56048 
+C 514.328159 651.11664 516.932949 657.405159 521.568854 662.041065 
+C 526.204759 666.67697 532.493279 669.28176 539.049439 669.28176 
+z
+" clip-path="url(#pc639ddad47)" style="fill: #0b1120; stroke: #fb9a8c; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_49">
+    <text style="fill: #e5edf7; font: 700 12px 'DejaVu Sans'; text-anchor: middle" x="460.982239" y="507.35077" transform="rotate(-0 460.982239 507.35077)">IDN</text>
+   </g>
+   <g id="text_50">
+    <g id="patch_52">
+     <path d="M 433.393723 471.2004 
+L 488.570755 471.2004 
+L 488.570755 458.574462 
+L 433.393723 458.574462 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #e5edf7; font: 11px 'DejaVu Sans'; text-anchor: middle" x="460.982239" y="467.922744" transform="rotate(-0 460.982239 467.922744)">Indonesia</text>
+   </g>
+   <g id="text_51">
+    <g id="patch_53">
+     <path d="M 431.697247 562.748773 
+L 490.267231 562.748773 
+L 490.267231 536.83864 
+L 431.697247 536.83864 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #9eafc8; font: 10.3px 'DejaVu Sans'" transform="translate(432.727247 545.695031)">Harvest 12</text>
+    <text style="fill: #9eafc8; font: 10.3px 'DejaVu Sans'" transform="translate(444.772614 559.576695)">Loss 0</text>
+   </g>
+   <g id="text_52">
+    <text style="fill: #e5edf7; font: 700 12px 'DejaVu Sans'; text-anchor: middle" x="617.116639" y="507.35077" transform="rotate(-0 617.116639 507.35077)">PHL</text>
+   </g>
+   <g id="text_53">
+    <g id="patch_54">
+     <path d="M 586.49453 471.2004 
+L 647.738748 471.2004 
+L 647.738748 458.574462 
+L 586.49453 458.574462 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #e5edf7; font: 11px 'DejaVu Sans'; text-anchor: middle" x="617.116639" y="467.922744" transform="rotate(-0 617.116639 467.922744)">Philippines</text>
+   </g>
+   <g id="text_54">
+    <g id="patch_55">
+     <path d="M 587.831647 562.748773 
+L 646.401631 562.748773 
+L 646.401631 536.83864 
+L 587.831647 536.83864 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #9eafc8; font: 10.3px 'DejaVu Sans'" transform="translate(588.861647 545.695031)">Harvest 12</text>
+    <text style="fill: #9eafc8; font: 10.3px 'DejaVu Sans'" transform="translate(600.907014 559.576695)">Loss 0</text>
+   </g>
+   <g id="text_55">
+    <text style="fill: #e5edf7; font: 700 12px 'DejaVu Sans'; text-anchor: middle" x="539.049439" y="647.87173" transform="rotate(-0 539.049439 647.87173)">THA</text>
+   </g>
+   <g id="text_56">
+    <g id="patch_56">
+     <path d="M 514.440376 611.72136 
+L 563.658501 611.72136 
+L 563.658501 599.095423 
+L 514.440376 599.095423 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #e5edf7; font: 11px 'DejaVu Sans'; text-anchor: middle" x="539.049439" y="608.443704" transform="rotate(-0 539.049439 608.443704)">Thailand</text>
+   </g>
+   <g id="text_57">
+    <g id="patch_57">
+     <path d="M 513.041134 703.269733 
+L 565.057744 703.269733 
+L 565.057744 677.3596 
+L 513.041134 677.3596 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #9eafc8; font: 10.3px 'DejaVu Sans'" transform="translate(514.071134 686.215991)">Harvest 2</text>
+    <text style="fill: #9eafc8; font: 10.3px 'DejaVu Sans'" transform="translate(519.563126 700.097655)">Loss 10</text>
+   </g>
+  </g>
+  <g id="axes_6">
+   <g id="patch_58">
+    <path d="M 758.027683 704.412 
+L 1018.251683 704.412 
+L 1018.251683 444.188 
+L 758.027683 444.188 
+z
+" style="fill: #111c30"/>
+   </g>
+   <g id="patch_59">
+    <path d="M 817.751047 537.163115 
+Q 832.006553 583.799439 862.63124 618.890268 
+" clip-path="url(#p5352a308f1)" style="fill: none; stroke: #7dd3fc; stroke-width: 1.96; stroke-linecap: round"/>
+    <path d="M 860.946312 612.397116 
+L 862.63124 618.890268 
+L 856.425762 616.342319 
+z
+" clip-path="url(#p5352a308f1)" style="fill: #7dd3fc; stroke: #7dd3fc; stroke-width: 1.96; stroke-linecap: round"/>
+   </g>
+   <g id="patch_60">
+    <path d="M 932.467024 499.807705 
+Q 888.135981 495.780247 845.987294 499.610078 
+" clip-path="url(#p5352a308f1)" style="fill: none; stroke: #7dd3fc; stroke-width: 1.96; stroke-linecap: round"/>
+    <path d="M 852.234153 502.054818 
+L 845.987294 499.610078 
+L 851.691201 496.079435 
+z
+" clip-path="url(#p5352a308f1)" style="fill: #7dd3fc; stroke: #7dd3fc; stroke-width: 1.96; stroke-linecap: round"/>
+   </g>
+   <g id="patch_61">
+    <path d="M 946.100244 531.451164 
+Q 919.65973 570.12452 901.674793 610.999347 
+" clip-path="url(#p5352a308f1)" style="fill: none; stroke: #7dd3fc; stroke-width: 1.96; stroke-linecap: round"/>
+    <path d="M 906.837171 606.715674 
+L 901.674793 610.999347 
+L 901.345282 604.299241 
+z
+" clip-path="url(#p5352a308f1)" style="fill: #7dd3fc; stroke: #7dd3fc; stroke-width: 1.96; stroke-linecap: round"/>
+   </g>
+   <g id="patch_62">
+    <path d="M 880.461118 611.436885 
+Q 866.205613 564.800561 835.845578 530.01298 
+" clip-path="url(#p5352a308f1)" style="fill: none; stroke: #7dd3fc; stroke-width: 2.32; stroke-linecap: round"/>
+    <path d="M 837.530506 536.506132 
+L 835.845578 530.01298 
+L 842.051056 532.560929 
+z
+" clip-path="url(#p5352a308f1)" style="fill: #7dd3fc; stroke: #7dd3fc; stroke-width: 2.32; stroke-linecap: round"/>
+   </g>
+   <g id="matplotlib.axis_11"/>
+   <g id="matplotlib.axis_12"/>
+   <g id="text_58">
+    <text style="fill: #e5edf7; font: 700 11px 'DejaVu Sans'; text-anchor: middle" x="888.139683" y="714.82096" transform="rotate(-0 888.139683 714.82096)">Regional unmet: 10 kt</text>
+   </g>
+   <g id="text_59">
+    <g id="patch_63">
+     <path d="M 828.242694 589.851362 
+L 838.605194 589.851362 
+L 838.605194 576.173237 
+L 828.242694 576.173237 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #e5edf7; font: 10px 'DejaVu Sans'; text-anchor: middle" x="833.423944" y="585.771675" transform="rotate(-0 833.423944 585.771675)">2</text>
+   </g>
+   <g id="text_60">
+    <g id="patch_64">
+     <path d="M 882.958433 503.134316 
+L 893.320933 503.134316 
+L 893.320933 489.456191 
+L 882.958433 489.456191 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #e5edf7; font: 10px 'DejaVu Sans'; text-anchor: middle" x="888.139683" y="499.054629" transform="rotate(-0 888.139683 499.054629)">2</text>
+   </g>
+   <g id="text_61">
+    <g id="patch_65">
+     <path d="M 896.567506 577.266929 
+L 943.839381 577.266929 
+L 943.839381 563.588804 
+L 896.567506 563.588804 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #e5edf7; font: 10px 'DejaVu Sans'; text-anchor: middle" x="920.203443" y="573.187242" transform="rotate(-0 920.203443 573.187242)">2 (2 pre)</text>
+   </g>
+   <g id="text_62">
+    <g id="patch_66">
+     <path d="M 859.606972 572.426763 
+L 869.969472 572.426763 
+L 869.969472 558.748638 
+L 859.606972 558.748638 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #e5edf7; font: 10px 'DejaVu Sans'; text-anchor: middle" x="864.788222" y="568.347075" transform="rotate(-0 864.788222 568.347075)">4</text>
+   </g>
+   <g id="patch_67">
+    <path d="M 810.072483 528.7608 
+C 816.628643 528.7608 822.917162 526.15601 827.553068 521.520105 
+C 832.188973 516.884199 834.793763 510.59568 834.793763 504.03952 
+C 834.793763 497.48336 832.188973 491.194841 827.553068 486.558935 
+C 822.917162 481.92303 816.628643 479.31824 810.072483 479.31824 
+C 803.516323 479.31824 797.227803 481.92303 792.591898 486.558935 
+C 787.955993 491.194841 785.351203 497.48336 785.351203 504.03952 
+C 785.351203 510.59568 787.955993 516.884199 792.591898 521.520105 
+C 797.227803 526.15601 803.516323 528.7608 810.072483 528.7608 
+z
+" clip-path="url(#p5352a308f1)" style="fill: #0b1120; stroke: #59b7ff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_68">
+    <path d="M 966.206883 528.7608 
+C 972.763043 528.7608 979.051562 526.15601 983.687468 521.520105 
+C 988.323373 516.884199 990.928163 510.59568 990.928163 504.03952 
+C 990.928163 497.48336 988.323373 491.194841 983.687468 486.558935 
+C 979.051562 481.92303 972.763043 479.31824 966.206883 479.31824 
+C 959.650723 479.31824 953.362203 481.92303 948.726298 486.558935 
+C 944.090393 491.194841 941.485603 497.48336 941.485603 504.03952 
+C 941.485603 510.59568 944.090393 516.884199 948.726298 521.520105 
+C 953.362203 526.15601 959.650723 528.7608 966.206883 528.7608 
+z
+" clip-path="url(#p5352a308f1)" style="fill: #0b1120; stroke: #59b7ff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_69">
+    <path d="M 888.139683 669.28176 
+C 894.695843 669.28176 900.984362 666.67697 905.620268 662.041065 
+C 910.256173 657.405159 912.860963 651.11664 912.860963 644.56048 
+C 912.860963 638.00432 910.256173 631.715801 905.620268 627.079895 
+C 900.984362 622.44399 894.695843 619.8392 888.139683 619.8392 
+C 881.583523 619.8392 875.295003 622.44399 870.659098 627.079895 
+C 866.023193 631.715801 863.418403 638.00432 863.418403 644.56048 
+C 863.418403 651.11664 866.023193 657.405159 870.659098 662.041065 
+C 875.295003 666.67697 881.583523 669.28176 888.139683 669.28176 
+z
+" clip-path="url(#p5352a308f1)" style="fill: #0b1120; stroke: #59b7ff; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_63">
+    <text style="fill: #e5edf7; font: 700 12px 'DejaVu Sans'; text-anchor: middle" x="810.072483" y="507.35077" transform="rotate(-0 810.072483 507.35077)">IDN</text>
+   </g>
+   <g id="text_64">
+    <g id="patch_70">
+     <path d="M 782.483967 471.2004 
+L 837.660998 471.2004 
+L 837.660998 458.574462 
+L 782.483967 458.574462 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #e5edf7; font: 11px 'DejaVu Sans'; text-anchor: middle" x="810.072483" y="467.922744" transform="rotate(-0 810.072483 467.922744)">Indonesia</text>
+   </g>
+   <g id="text_65">
+    <g id="patch_71">
+     <path d="M 786.89185 548.867109 
+L 833.253116 548.867109 
+L 833.253116 536.83864 
+L 786.89185 536.83864 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #9eafc8; font: 10.3px 'DejaVu Sans'; text-anchor: middle" x="810.072483" y="545.695031" transform="rotate(-0 810.072483 545.695031)">Unmet 0</text>
+   </g>
+   <g id="text_66">
+    <text style="fill: #e5edf7; font: 700 12px 'DejaVu Sans'; text-anchor: middle" x="966.206883" y="507.35077" transform="rotate(-0 966.206883 507.35077)">PHL</text>
+   </g>
+   <g id="text_67">
+    <g id="patch_72">
+     <path d="M 935.584773 471.2004 
+L 996.828992 471.2004 
+L 996.828992 458.574462 
+L 935.584773 458.574462 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #e5edf7; font: 11px 'DejaVu Sans'; text-anchor: middle" x="966.206883" y="467.922744" transform="rotate(-0 966.206883 467.922744)">Philippines</text>
+   </g>
+   <g id="text_68">
+    <g id="patch_73">
+     <path d="M 943.02625 548.867109 
+L 989.387516 548.867109 
+L 989.387516 536.83864 
+L 943.02625 536.83864 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #fb9a8c; font: 10.3px 'DejaVu Sans'; text-anchor: middle" x="966.206883" y="545.695031" transform="rotate(-0 966.206883 545.695031)">Unmet 3</text>
+   </g>
+   <g id="text_69">
+    <text style="fill: #e5edf7; font: 700 12px 'DejaVu Sans'; text-anchor: middle" x="888.139683" y="647.87173" transform="rotate(-0 888.139683 647.87173)">THA</text>
+   </g>
+   <g id="text_70">
+    <g id="patch_74">
+     <path d="M 863.53062 611.72136 
+L 912.748745 611.72136 
+L 912.748745 599.095423 
+L 863.53062 599.095423 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #e5edf7; font: 11px 'DejaVu Sans'; text-anchor: middle" x="888.139683" y="608.443704" transform="rotate(-0 888.139683 608.443704)">Thailand</text>
+   </g>
+   <g id="text_71">
+    <g id="patch_75">
+     <path d="M 864.95905 689.388069 
+L 911.320316 689.388069 
+L 911.320316 677.3596 
+L 864.95905 677.3596 
+z
+" style="fill: #111c30"/>
+    </g>
+    <text style="fill: #fb9a8c; font: 10.3px 'DejaVu Sans'; text-anchor: middle" x="888.139683" y="686.215991" transform="rotate(-0 888.139683 686.215991)">Unmet 7</text>
+   </g>
+  </g>
+  <g id="text_72">
+   <text style="fill: #e5edf7; font: 700 19px 'DejaVu Sans'; text-anchor: start" x="14.529439" y="21.637031" transform="rotate(-0 14.529439 21.637031)">Engineering check · One matched season: promises, shocks, and delivery</text>
+  </g>
+  <g id="text_73">
+   <text style="fill: #9eafc8; font: 11px 'DejaVu Sans'; text-anchor: start" x="14.529439" y="41.868" transform="rotate(-0 14.529439 41.868)">Training seed 0 · scenario 2000000000 · localized shocks · all quantities in kt</text>
+  </g>
+  <g id="text_74">
+   <text style="fill: #9eafc8; font: 10.5px 'DejaVu Sans'; text-anchor: start" x="14.529439" y="63.4392" transform="rotate(-0 14.529439 63.4392)">Selection: Median absolute shortage difference among episodes with promises; ties use the lowest scenario seed.</text>
+  </g>
+  <g id="text_75">
+   <text style="fill: #9eafc8; font: 10.3px 'DejaVu Sans'; text-anchor: start" x="14.529439" y="746.784" transform="rotate(-0 14.529439 746.784)">Arrows point from seller to buyer. Dashed: binding promise. Solid: actual delivery; labels in parentheses identify the advance part.</text>
+  </g>
+  <g id="text_76">
+   <text style="fill: #9eafc8; font: 10.3px 'DejaVu Sans'; text-anchor: start" x="14.529439" y="764.5032" transform="rotate(-0 14.529439 764.5032)">This selected trace illustrates decisions; held-out averages and uncertainty are reported separately.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6b8eda71e9">
+   <rect x="59.847195" y="118.908" width="260.224" height="260.224"/>
+  </clipPath>
+  <clipPath id="p08b789b1c6">
+   <rect x="408.937439" y="118.908" width="260.224" height="260.224"/>
+  </clipPath>
+  <clipPath id="p681391ab42">
+   <rect x="758.027683" y="118.908" width="260.224" height="260.224"/>
+  </clipPath>
+  <clipPath id="p0d61ec73b5">
+   <rect x="59.847195" y="444.188" width="260.224" height="260.224"/>
+  </clipPath>
+  <clipPath id="pc639ddad47">
+   <rect x="408.937439" y="444.188" width="260.224" height="260.224"/>
+  </clipPath>
+  <clipPath id="p5352a308f1">
+   <rect x="758.027683" y="444.188" width="260.224" height="260.224"/>
+  </clipPath>
+ </defs>
+</svg>

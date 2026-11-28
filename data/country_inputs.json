@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "scenario_type": "synthetic_reserve_scale",
+  "quantity_unit": "thousand metric tonnes of rice (kt)",
+  "provenance": {
+    "title": "ASEAN Plus Three Emergency Rice Reserve Agreement, Attachment 1",
+    "source_url": "https://bo.dsaj.gov.mo/bo/ii/2013/34/aviso29.asp",
+    "source_document_date": "2011-10-07",
+    "source_location": "Attachment 1: Earmarked Rice Quantity of Each ASEAN Plus Three Country",
+    "accessed_on": "2026-11-28",
+    "source_unit": "MT (metric tonnes)",
+    "conversion": "initial_stock_kt = source_earmark_tonnes / 1000",
+    "interpretation": "Sourced earmarks set the scale of synthetic available inventories. The experiment assumes the entire earmark is physically available. These are not observations of national rice stocks, production, or consumption.",
+    "synthetic_fields": ["initial_stock_kt availability assumption", "demand_kt", "normal_harvest_kt"],
+    "cross_check_url": "https://www.un.org/ohrlls/sites/www.un.org.ohrlls/files/speaker_-_dr._choomjet_karnjanakesorn_asean_apterr.pdf"
+  },
+  "countries": [
+    {
+      "name": "Indonesia",
+      "source_earmark_tonnes": 12000,
+      "initial_stock_kt": 12,
+      "demand_kt": 22,
+      "normal_harvest_kt": 12
+    },
+    {
+      "name": "Philippines",
+      "source_earmark_tonnes": 12000,
+      "initial_stock_kt": 12,
+      "demand_kt": 23,
+      "normal_harvest_kt": 12
+    },
+    {
+      "name": "Thailand",
+      "source_earmark_tonnes": 15000,
+      "initial_stock_kt": 15,
+      "demand_kt": 24,
+      "normal_harvest_kt": 12
+    }
+  ]
+}

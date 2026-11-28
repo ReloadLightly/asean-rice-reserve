@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "asean-rice-reserve"
+version = "0.1.0"
+description = "Decentralized rice reserve commitments under uncertain harvests"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy==2.2.6",
+  "torch==2.7.1",
+  "pettingzoo==1.24.3",
+  "gymnasium==0.29.1",
+  "scipy==1.15.3",
+  "matplotlib==3.9.4",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==8.3.5"]
+
+[project.scripts]
+rice-reserve = "rice_reserve.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["rice_reserve*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

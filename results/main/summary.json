@@ -1,0 +1,1250 @@
+{
+  "means": [
+    {
+      "algorithm": "planner",
+      "treatment": "physical_bound",
+      "regime": "all",
+      "records": 1024,
+      "regional_unmet": 8.3017578125,
+      "regional_loss": 83.30605468750002,
+      "regional_domestic_cost": 0.2884765625000001,
+      "shipment_total": 2.884765625,
+      "advance_total": 0.0,
+      "unmet_Indonesia": 2.685546875,
+      "unmet_Philippines": 3.25390625,
+      "unmet_Thailand": 2.3623046875,
+      "cost_Indonesia": 0.13457031249999996,
+      "cost_Philippines": 0.8648437500000001,
+      "cost_Thailand": -0.7109375,
+      "loss_Indonesia": 26.9900390625,
+      "loss_Philippines": 33.40390625,
+      "loss_Thailand": 22.912109374999996
+    },
+    {
+      "algorithm": "planner",
+      "treatment": "physical_bound",
+      "regime": "localized",
+      "records": 512,
+      "regional_unmet": 2.517578125,
+      "regional_loss": 25.612499999999997,
+      "regional_domestic_cost": 0.4367187500000001,
+      "shipment_total": 4.3671875,
+      "advance_total": 0.0,
+      "unmet_Indonesia": 0.32421875,
+      "unmet_Philippines": 1.0078125,
+      "unmet_Thailand": 1.185546875,
+      "cost_Indonesia": 0.5816406249999999,
+      "cost_Philippines": 1.1625,
+      "cost_Thailand": -1.307421875,
+      "loss_Indonesia": 3.8238281250000004,
+      "loss_Philippines": 11.240625,
+      "loss_Thailand": 10.548046874999999
+    },
+    {
+      "algorithm": "planner",
+      "treatment": "physical_bound",
+      "regime": "correlated",
+      "records": 512,
+      "regional_unmet": 14.0859375,
+      "regional_loss": 140.99960937500003,
+      "regional_domestic_cost": 0.14023437500000013,
+      "shipment_total": 1.40234375,
+      "advance_total": 0.0,
+      "unmet_Indonesia": 5.046875,
+      "unmet_Philippines": 5.5,
+      "unmet_Thailand": 3.5390625,
+      "cost_Indonesia": -0.3125,
+      "cost_Philippines": 0.5671875000000001,
+      "cost_Thailand": -0.11445312499999996,
+      "loss_Indonesia": 50.15625,
+      "loss_Philippines": 55.567187499999996,
+      "loss_Thailand": 35.276171874999996
+    },
+    {
+      "algorithm": "ppo",
+      "treatment": "advance",
+      "regime": "all",
+      "records": 5120,
+      "regional_unmet": 11.540625,
+      "regional_loss": 115.80625,
+      "regional_domestic_cost": 0.40000000000000036,
+      "shipment_total": 4.0,
+      "advance_total": 2.0,
+      "unmet_Indonesia": 2.99609375,
+      "unmet_Philippines": 5.20234375,
+      "unmet_Thailand": 3.3421875,
+      "cost_Indonesia": 1.8399999999999994,
+      "cost_Philippines": -0.7200000000000001,
+      "cost_Thailand": -0.72,
+      "loss_Indonesia": 31.800937499999996,
+      "loss_Philippines": 51.303437499999994,
+      "loss_Thailand": 32.701875
+    },
+    {
+      "algorithm": "ppo",
+      "treatment": "advance",
+      "regime": "localized",
+      "records": 2560,
+      "regional_unmet": 7.345703125,
+      "regional_loss": 73.85703125,
+      "regional_domestic_cost": 0.40000000000000036,
+      "shipment_total": 4.0,
+      "advance_total": 2.0,
+      "unmet_Indonesia": 1.8921875,
+      "unmet_Philippines": 3.405859375,
+      "unmet_Thailand": 2.04765625,
+      "cost_Indonesia": 1.8399999999999994,
+      "cost_Philippines": -0.7200000000000001,
+      "cost_Thailand": -0.72,
+      "loss_Indonesia": 20.761875,
+      "loss_Philippines": 33.33859375,
+      "loss_Thailand": 19.7565625
+    },
+    {
+      "algorithm": "ppo",
+      "treatment": "advance",
+      "regime": "correlated",
+      "records": 2560,
+      "regional_unmet": 15.735546875,
+      "regional_loss": 157.75546875,
+      "regional_domestic_cost": 0.40000000000000036,
+      "shipment_total": 4.0,
+      "advance_total": 2.0,
+      "unmet_Indonesia": 4.1,
+      "unmet_Philippines": 6.998828125,
+      "unmet_Thailand": 4.63671875,
+      "cost_Indonesia": 1.8399999999999994,
+      "cost_Philippines": -0.7200000000000001,
+      "cost_Thailand": -0.72,
+      "loss_Indonesia": 42.839999999999996,
+      "loss_Philippines": 69.26828125,
+      "loss_Thailand": 45.647187499999994
+    },
+    {
+      "algorithm": "ppo",
+      "treatment": "spot",
+      "regime": "all",
+      "records": 5120,
+      "regional_unmet": 10.64140625,
+      "regional_loss": 106.6140625,
+      "regional_domestic_cost": 0.20000000000000018,
+      "shipment_total": 2.0,
+      "advance_total": 0.0,
+      "unmet_Indonesia": 3.06640625,
+      "unmet_Philippines": 4.3203125,
+      "unmet_Thailand": 3.2546875,
+      "cost_Indonesia": 0.8799999999999999,
+      "cost_Philippines": 0.07999999999999999,
+      "cost_Thailand": -0.76,
+      "loss_Indonesia": 31.544062500000003,
+      "loss_Philippines": 43.283125,
+      "loss_Thailand": 31.786875
+    },
+    {
+      "algorithm": "ppo",
+      "treatment": "spot",
+      "regime": "localized",
+      "records": 2560,
+      "regional_unmet": 6.144921875,
+      "regional_loss": 61.64921875,
+      "regional_domestic_cost": 0.20000000000000018,
+      "shipment_total": 2.0,
+      "advance_total": 0.0,
+      "unmet_Indonesia": 1.7609375,
+      "unmet_Philippines": 2.471875,
+      "unmet_Thailand": 1.912109375,
+      "cost_Indonesia": 0.8799999999999999,
+      "cost_Philippines": 0.07999999999999999,
+      "cost_Thailand": -0.76,
+      "loss_Indonesia": 18.489375000000003,
+      "loss_Philippines": 24.79875,
+      "loss_Thailand": 18.361093750000002
+    },
+    {
+      "algorithm": "ppo",
+      "treatment": "spot",
+      "regime": "correlated",
+      "records": 2560,
+      "regional_unmet": 15.137890625,
+      "regional_loss": 151.57890625,
+      "regional_domestic_cost": 0.20000000000000018,
+      "shipment_total": 2.0,
+      "advance_total": 0.0,
+      "unmet_Indonesia": 4.371875,
+      "unmet_Philippines": 6.16875,
+      "unmet_Thailand": 4.597265625,
+      "cost_Indonesia": 0.8799999999999999,
+      "cost_Philippines": 0.07999999999999999,
+      "cost_Thailand": -0.76,
+      "loss_Indonesia": 44.59875,
+      "loss_Philippines": 61.7675,
+      "loss_Thailand": 45.212656249999995
+    },
+    {
+      "algorithm": "self_insurance",
+      "treatment": "spot",
+      "regime": "all",
+      "records": 1024,
+      "regional_unmet": 10.5859375,
+      "regional_loss": 105.859375,
+      "regional_domestic_cost": 0.0,
+      "shipment_total": 0.0,
+      "advance_total": 0.0,
+      "unmet_Indonesia": 3.54296875,
+      "unmet_Philippines": 4.23828125,
+      "unmet_Thailand": 2.8046875,
+      "cost_Indonesia": 0.0,
+      "cost_Philippines": 0.0,
+      "cost_Thailand": 0.0,
+      "loss_Indonesia": 35.4296875,
+      "loss_Philippines": 42.3828125,
+      "loss_Thailand": 28.046875
+    },
+    {
+      "algorithm": "self_insurance",
+      "treatment": "spot",
+      "regime": "localized",
+      "records": 512,
+      "regional_unmet": 6.03125,
+      "regional_loss": 60.3125,
+      "regional_domestic_cost": 0.0,
+      "shipment_total": 0.0,
+      "advance_total": 0.0,
+      "unmet_Indonesia": 2.0390625,
+      "unmet_Philippines": 2.337890625,
+      "unmet_Thailand": 1.654296875,
+      "cost_Indonesia": 0.0,
+      "cost_Philippines": 0.0,
+      "cost_Thailand": 0.0,
+      "loss_Indonesia": 20.390625,
+      "loss_Philippines": 23.37890625,
+      "loss_Thailand": 16.54296875
+    },
+    {
+      "algorithm": "self_insurance",
+      "treatment": "spot",
+      "regime": "correlated",
+      "records": 512,
+      "regional_unmet": 15.140625,
+      "regional_loss": 151.40625,
+      "regional_domestic_cost": 0.0,
+      "shipment_total": 0.0,
+      "advance_total": 0.0,
+      "unmet_Indonesia": 5.046875,
+      "unmet_Philippines": 6.138671875,
+      "unmet_Thailand": 3.955078125,
+      "cost_Indonesia": 0.0,
+      "cost_Philippines": 0.0,
+      "cost_Thailand": 0.0,
+      "loss_Indonesia": 50.46875,
+      "loss_Philippines": 61.38671875,
+      "loss_Thailand": 39.55078125
+    },
+    {
+      "algorithm": "threshold",
+      "treatment": "advance",
+      "regime": "all",
+      "records": 1024,
+      "regional_unmet": 8.4970703125,
+      "regional_loss": 85.415234375,
+      "regional_domestic_cost": 0.44453125000000027,
+      "shipment_total": 4.4453125,
+      "advance_total": 0.94921875,
+      "unmet_Indonesia": 3.267578125,
+      "unmet_Philippines": 2.83984375,
+      "unmet_Thailand": 2.3896484375,
+      "cost_Indonesia": -0.4248046875,
+      "cost_Philippines": 1.4203125,
+      "cost_Thailand": -0.5509765625,
+      "loss_Indonesia": 32.2509765625,
+      "loss_Philippines": 29.81875,
+      "loss_Thailand": 23.3455078125
+    },
+    {
+      "algorithm": "threshold",
+      "treatment": "advance",
+      "regime": "localized",
+      "records": 512,
+      "regional_unmet": 2.908203125,
+      "regional_loss": 29.746484375,
+      "regional_domestic_cost": 0.6644531250000003,
+      "shipment_total": 6.64453125,
+      "advance_total": 1.125,
+      "unmet_Indonesia": 1.62890625,
+      "unmet_Philippines": 0.66796875,
+      "unmet_Thailand": 0.611328125,
+      "cost_Indonesia": -0.723046875,
+      "cost_Philippines": 1.7273437500000002,
+      "cost_Thailand": -0.33984375,
+      "loss_Indonesia": 15.566015625,
+      "loss_Philippines": 8.40703125,
+      "loss_Thailand": 5.7734375
+    },
+    {
+      "algorithm": "threshold",
+      "treatment": "advance",
+      "regime": "correlated",
+      "records": 512,
+      "regional_unmet": 14.0859375,
+      "regional_loss": 141.083984375,
+      "regional_domestic_cost": 0.2246093750000002,
+      "shipment_total": 2.24609375,
+      "advance_total": 0.7734375,
+      "unmet_Indonesia": 4.90625,
+      "unmet_Philippines": 5.01171875,
+      "unmet_Thailand": 4.16796875,
+      "cost_Indonesia": -0.1265625,
+      "cost_Philippines": 1.11328125,
+      "cost_Thailand": -0.762109375,
+      "loss_Indonesia": 48.9359375,
+      "loss_Philippines": 51.23046875,
+      "loss_Thailand": 40.917578125
+    },
+    {
+      "algorithm": "threshold",
+      "treatment": "spot",
+      "regime": "all",
+      "records": 1024,
+      "regional_unmet": 8.53515625,
+      "regional_loss": 85.73671875000001,
+      "regional_domestic_cost": 0.3851562500000002,
+      "shipment_total": 3.8515625,
+      "advance_total": 0.0,
+      "unmet_Indonesia": 3.306640625,
+      "unmet_Philippines": 2.8544921875,
+      "unmet_Thailand": 2.3740234375,
+      "cost_Indonesia": -0.4677734375,
+      "cost_Philippines": 1.5652343750000002,
+      "cost_Thailand": -0.7123046875000001,
+      "loss_Indonesia": 32.5986328125,
+      "loss_Philippines": 30.11015625,
+      "loss_Thailand": 23.0279296875
+    },
+    {
+      "algorithm": "threshold",
+      "treatment": "spot",
+      "regime": "localized",
+      "records": 512,
+      "regional_unmet": 2.984375,
+      "regional_loss": 30.442578125,
+      "regional_domestic_cost": 0.5988281250000003,
+      "shipment_total": 5.98828125,
+      "advance_total": 0.0,
+      "unmet_Indonesia": 1.62890625,
+      "unmet_Philippines": 0.505859375,
+      "unmet_Thailand": 0.849609375,
+      "cost_Indonesia": -0.723046875,
+      "cost_Philippines": 2.23671875,
+      "cost_Thailand": -0.9148437500000001,
+      "loss_Indonesia": 15.566015625,
+      "loss_Philippines": 7.2953125,
+      "loss_Thailand": 7.581250000000001
+    },
+    {
+      "algorithm": "threshold",
+      "treatment": "spot",
+      "regime": "correlated",
+      "records": 512,
+      "regional_unmet": 14.0859375,
+      "regional_loss": 141.030859375,
+      "regional_domestic_cost": 0.17148437500000016,
+      "shipment_total": 1.71484375,
+      "advance_total": 0.0,
+      "unmet_Indonesia": 4.984375,
+      "unmet_Philippines": 5.203125,
+      "unmet_Thailand": 3.8984375,
+      "cost_Indonesia": -0.2125,
+      "cost_Philippines": 0.89375,
+      "cost_Thailand": -0.509765625,
+      "loss_Indonesia": 49.63125,
+      "loss_Philippines": 52.925,
+      "loss_Thailand": 38.474609375
+    }
+  ],
+  "paired": [
+    {
+      "regime": "all",
+      "metric": "regional_unmet",
+      "mean_difference": 0.89921875,
+      "seed_sd": 0.9849460459227736,
+      "seed_t95": [
+        -0.3237532953954616,
+        2.1221907953954613
+      ],
+      "two_way_bootstrap95": [
+        0.18708984374999998,
+        1.7243554687499991
+      ],
+      "seed_differences": [
+        2.40234375,
+        0.0,
+        1.20703125,
+        0.83203125,
+        0.0546875
+      ]
+    },
+    {
+      "regime": "all",
+      "metric": "regional_loss",
+      "mean_difference": 9.192187499999982,
+      "seed_sd": 10.070943480523237,
+      "seed_t95": [
+        -3.3125404477106564,
+        21.69691544771062
+      ],
+      "two_way_bootstrap95": [
+        1.8708749999996674,
+        17.569191406248862
+      ],
+      "seed_differences": [
+        24.42343750000043,
+        0.0,
+        12.470312499999734,
+        8.720312499999746,
+        0.346875000000004
+      ]
+    },
+    {
+      "regime": "all",
+      "metric": "regional_domestic_cost",
+      "mean_difference": 0.199999999999997,
+      "seed_sd": 0.2828427124746148,
+      "seed_t95": [
+        -0.15119561323403152,
+        0.5511956132340255
+      ],
+      "two_way_bootstrap95": [
+        -0.039999999999997725,
+        0.4000000000000374
+      ],
+      "seed_differences": [
+        0.39999999999999397,
+        0.0,
+        0.39999999999999397,
+        0.39999999999999397,
+        -0.19999999999999699
+      ]
+    },
+    {
+      "regime": "all",
+      "metric": "shipment_total",
+      "mean_difference": 2.0,
+      "seed_sd": 2.8284271247461903,
+      "seed_t95": [
+        -1.5119561323403379,
+        5.511956132340337
+      ],
+      "two_way_bootstrap95": [
+        -0.4,
+        4.0
+      ],
+      "seed_differences": [
+        4.0,
+        0.0,
+        4.0,
+        4.0,
+        -2.0
+      ]
+    },
+    {
+      "regime": "all",
+      "metric": "advance_total",
+      "mean_difference": 2.0,
+      "seed_sd": 2.0,
+      "seed_t95": [
+        -0.483327996407533,
+        4.483327996407533
+      ],
+      "two_way_bootstrap95": [
+        0.4,
+        3.6
+      ],
+      "seed_differences": [
+        4.0,
+        0.0,
+        4.0,
+        2.0,
+        0.0
+      ]
+    },
+    {
+      "regime": "all",
+      "metric": "unmet_Indonesia",
+      "mean_difference": -0.0703125,
+      "seed_sd": 2.0726862129147845,
+      "seed_t95": [
+        -2.6438923501495943,
+        2.5032673501495943
+      ],
+      "two_way_bootstrap95": [
+        -1.59326171875,
+        1.679306640625
+      ],
+      "seed_differences": [
+        -1.16015625,
+        0.0,
+        -2.3828125,
+        3.19140625,
+        0.0
+      ]
+    },
+    {
+      "regime": "all",
+      "metric": "unmet_Philippines",
+      "mean_difference": 0.88203125,
+      "seed_sd": 2.2335731187836956,
+      "seed_t95": [
+        -1.8913160789494199,
+        3.6553785789494198
+      ],
+      "two_way_bootstrap95": [
+        -0.9548046875,
+        2.555107421875
+      ],
+      "seed_differences": [
+        2.0,
+        0.0,
+        3.58984375,
+        -2.359375,
+        1.1796875
+      ]
+    },
+    {
+      "regime": "all",
+      "metric": "unmet_Thailand",
+      "mean_difference": 0.0875,
+      "seed_sd": 0.9576990654688977,
+      "seed_t95": [
+        -1.1016404507061222,
+        1.276640450706122
+      ],
+      "two_way_bootstrap95": [
+        -0.669140625,
+        0.93515625
+      ],
+      "seed_differences": [
+        1.5625,
+        0.0,
+        0.0,
+        0.0,
+        -1.125
+      ]
+    },
+    {
+      "regime": "all",
+      "metric": "cost_Indonesia",
+      "mean_difference": 0.9600000000000101,
+      "seed_sd": 3.539491488900642,
+      "seed_t95": [
+        -3.434859153716564,
+        5.354859153716584
+      ],
+      "two_way_bootstrap95": [
+        -1.6,
+        3.519999999999919
+      ],
+      "seed_differences": [
+        4.400000000000025,
+        0.0,
+        4.400000000000025,
+        -4.0,
+        0.0
+      ]
+    },
+    {
+      "regime": "all",
+      "metric": "cost_Philippines",
+      "mean_difference": -0.7999999999999815,
+      "seed_sd": 3.264965543462892,
+      "seed_t95": [
+        -4.853990170693649,
+        3.2539901706936862
+      ],
+      "two_way_bootstrap95": [
+        -2.9600000000002558,
+        1.8399999999998604
+      ],
+      "seed_differences": [
+        -2.0,
+        0.0,
+        -4.19999999999992,
+        4.400000000000025,
+        -2.2000000000000126
+      ]
+    },
+    {
+      "regime": "all",
+      "metric": "cost_Thailand",
+      "mean_difference": 0.03999999999999941,
+      "seed_sd": 1.417039166713468,
+      "seed_t95": [
+        -1.719486517352779,
+        1.7994865173527776
+      ],
+      "two_way_bootstrap95": [
+        -1.1600000000000363,
+        1.2
+      ],
+      "seed_differences": [
+        -2.0,
+        0.0,
+        0.19999999999999699,
+        0.0,
+        2.0
+      ]
+    },
+    {
+      "regime": "all",
+      "metric": "loss_Indonesia",
+      "mean_difference": 0.2568749999999923,
+      "seed_sd": 17.379438317181116,
+      "seed_t95": [
+        -21.32254786744685,
+        21.836297867446838
+      ],
+      "two_way_bootstrap95": [
+        -12.079476562499408,
+        15.273066406248864
+      ],
+      "seed_differences": [
+        -7.201562500000048,
+        0.0,
+        -19.42812499999999,
+        27.9140625,
+        0.0
+      ]
+    },
+    {
+      "regime": "all",
+      "metric": "loss_Philippines",
+      "mean_difference": 8.020312499999907,
+      "seed_sd": 19.155051068720912,
+      "seed_t95": [
+        -15.763824795785432,
+        31.804449795785246
+      ],
+      "two_way_bootstrap95": [
+        -7.614999999999706,
+        22.619355468751063
+      ],
+      "seed_differences": [
+        18.0,
+        0.0,
+        31.69843749999951,
+        -19.193749999999962,
+        9.596874999999981
+      ]
+    },
+    {
+      "regime": "all",
+      "metric": "loss_Thailand",
+      "mean_difference": 0.9149999999999995,
+      "seed_sd": 8.170939358482597,
+      "seed_t95": [
+        -9.230561232934022,
+        11.06056123293402
+      ],
+      "two_way_bootstrap95": [
+        -5.4749648437500005,
+        8.16923632812499
+      ],
+      "seed_differences": [
+        13.625,
+        0.0,
+        0.19999999999999707,
+        0.0,
+        -9.25
+      ]
+    },
+    {
+      "regime": "localized",
+      "metric": "regional_unmet",
+      "mean_difference": 1.20078125,
+      "seed_sd": 1.1824050019959815,
+      "seed_t95": [
+        -0.26736847227446314,
+        2.668930972274463
+      ],
+      "two_way_bootstrap95": [
+        0.3217578125,
+        2.1281640625
+      ],
+      "seed_differences": [
+        2.673828125,
+        0.0,
+        1.939453125,
+        1.375,
+        0.015625
+      ]
+    },
+    {
+      "regime": "localized",
+      "metric": "regional_loss",
+      "mean_difference": 12.207812499999891,
+      "seed_sd": 12.076638196307334,
+      "seed_t95": [
+        -2.7873143676873973,
+        27.20293936768718
+      ],
+      "two_way_bootstrap95": [
+        3.171339843749962,
+        21.65078125000103
+      ],
+      "seed_differences": [
+        27.13828124999977,
+        0.0,
+        19.79453124999983,
+        14.149999999999855,
+        -0.04375000000000148
+      ]
+    },
+    {
+      "regime": "localized",
+      "metric": "regional_domestic_cost",
+      "mean_difference": 0.20000000000000182,
+      "seed_sd": 0.28284271247462156,
+      "seed_t95": [
+        -0.15119561323403516,
+        0.5511956132340388
+      ],
+      "two_way_bootstrap95": [
+        -0.0399999999999968,
+        0.399999999999984
+      ],
+      "seed_differences": [
+        0.4000000000000036,
+        0.0,
+        0.4000000000000036,
+        0.4000000000000036,
+        -0.2000000000000018
+      ]
+    },
+    {
+      "regime": "localized",
+      "metric": "shipment_total",
+      "mean_difference": 2.0,
+      "seed_sd": 2.8284271247461903,
+      "seed_t95": [
+        -1.5119561323403379,
+        5.511956132340337
+      ],
+      "two_way_bootstrap95": [
+        -0.4,
+        4.0
+      ],
+      "seed_differences": [
+        4.0,
+        0.0,
+        4.0,
+        4.0,
+        -2.0
+      ]
+    },
+    {
+      "regime": "localized",
+      "metric": "advance_total",
+      "mean_difference": 2.0,
+      "seed_sd": 2.0,
+      "seed_t95": [
+        -0.483327996407533,
+        4.483327996407533
+      ],
+      "two_way_bootstrap95": [
+        0.4,
+        3.6
+      ],
+      "seed_differences": [
+        4.0,
+        0.0,
+        4.0,
+        2.0,
+        0.0
+      ]
+    },
+    {
+      "regime": "localized",
+      "metric": "unmet_Indonesia",
+      "mean_difference": 0.13125,
+      "seed_sd": 1.5437685822515221,
+      "seed_t95": [
+        -1.785591870139785,
+        2.048091870139785
+      ],
+      "two_way_bootstrap95": [
+        -0.871875,
+        1.4698046874999984
+      ],
+      "seed_differences": [
+        -0.6484375,
+        0.0,
+        -1.390625,
+        2.6953125,
+        0.0
+      ]
+    },
+    {
+      "regime": "localized",
+      "metric": "unmet_Philippines",
+      "mean_difference": 0.933984375,
+      "seed_sd": 1.7963029830009973,
+      "seed_t95": [
+        -1.2964203688583709,
+        3.164389118858371
+      ],
+      "two_way_bootstrap95": [
+        -0.4454296875,
+        2.385185546875
+      ],
+      "seed_differences": [
+        2.0,
+        0.0,
+        3.330078125,
+        -1.3203125,
+        0.66015625
+      ]
+    },
+    {
+      "regime": "localized",
+      "metric": "unmet_Thailand",
+      "mean_difference": 0.135546875,
+      "seed_sd": 0.7197121193004663,
+      "seed_t95": [
+        -0.7580937526063232,
+        1.029187502606323
+      ],
+      "two_way_bootstrap95": [
+        -0.36802734375,
+        0.7933886718749998
+      ],
+      "seed_differences": [
+        1.322265625,
+        0.0,
+        0.0,
+        0.0,
+        -0.64453125
+      ]
+    },
+    {
+      "regime": "localized",
+      "metric": "cost_Indonesia",
+      "mean_difference": 0.9600000000000168,
+      "seed_sd": 3.539491488900651,
+      "seed_t95": [
+        -3.434859153716568,
+        5.3548591537166015
+      ],
+      "two_way_bootstrap95": [
+        -1.6,
+        3.5199999999998646
+      ],
+      "seed_differences": [
+        4.400000000000042,
+        0.0,
+        4.400000000000042,
+        -4.0,
+        0.0
+      ]
+    },
+    {
+      "regime": "localized",
+      "metric": "cost_Philippines",
+      "mean_difference": -0.8,
+      "seed_sd": 3.264965543462926,
+      "seed_t95": [
+        -4.853990170693709,
+        3.2539901706937098
+      ],
+      "two_way_bootstrap95": [
+        -2.959999999999895,
+        1.8000000000000125
+      ],
+      "seed_differences": [
+        -2.0,
+        0.0,
+        -4.2000000000000215,
+        4.400000000000042,
+        -2.200000000000021
+      ]
+    },
+    {
+      "regime": "localized",
+      "metric": "cost_Thailand",
+      "mean_difference": 0.04000000000000035,
+      "seed_sd": 1.417039166713468,
+      "seed_t95": [
+        -1.719486517352778,
+        1.7994865173527785
+      ],
+      "two_way_bootstrap95": [
+        -1.1600000000000363,
+        1.2
+      ],
+      "seed_differences": [
+        -2.0,
+        0.0,
+        0.2000000000000018,
+        0.0,
+        2.0
+      ]
+    },
+    {
+      "regime": "localized",
+      "metric": "loss_Indonesia",
+      "mean_difference": 2.2724999999999964,
+      "seed_sd": 12.203873096467682,
+      "seed_t95": [
+        -12.880609862531447,
+        17.425609862531438
+      ],
+      "two_way_bootstrap95": [
+        -5.4225000000001415,
+        13.177335937500274
+      ],
+      "seed_differences": [
+        -2.0843749999999823,
+        0.0,
+        -9.506250000000037,
+        22.953125,
+        0.0
+      ]
+    },
+    {
+      "regime": "localized",
+      "metric": "loss_Philippines",
+      "mean_difference": 8.539843749999951,
+      "seed_sd": 15.02564121090429,
+      "seed_t95": [
+        -10.116953991506753,
+        27.196641491506654
+      ],
+      "two_way_bootstrap95": [
+        -2.899335937500159,
+        20.93185546875068
+      ],
+      "seed_differences": [
+        18.0,
+        0.0,
+        29.100781249999745,
+        -8.80312499999997,
+        4.401562499999985
+      ]
+    },
+    {
+      "regime": "localized",
+      "metric": "loss_Thailand",
+      "mean_difference": 1.3954687500000005,
+      "seed_sd": 5.831212381811939,
+      "seed_t95": [
+        -5.84493773037592,
+        8.63587523037592
+      ],
+      "two_way_bootstrap95": [
+        -2.4798593750000006,
+        6.76875
+      ],
+      "seed_differences": [
+        11.22265625,
+        0.0,
+        0.20000000000000198,
+        0.0,
+        -4.4453125
+      ]
+    },
+    {
+      "regime": "correlated",
+      "metric": "regional_unmet",
+      "mean_difference": 0.59765625,
+      "seed_sd": 0.8763841852248959,
+      "seed_t95": [
+        -0.49051844138889455,
+        1.6858309413888946
+      ],
+      "two_way_bootstrap95": [
+        0.09998046875000001,
+        1.3860449218749995
+      ],
+      "seed_differences": [
+        2.130859375,
+        0.0,
+        0.474609375,
+        0.2890625,
+        0.09375
+      ]
+    },
+    {
+      "regime": "correlated",
+      "metric": "regional_loss",
+      "mean_difference": 6.176562499999978,
+      "seed_sd": 8.921432354797561,
+      "seed_t95": [
+        -4.900858867362405,
+        17.25398386736236
+      ],
+      "two_way_bootstrap95": [
+        1.0154062500000447,
+        14.18319531250068
+      ],
+      "seed_differences": [
+        21.708593749999793,
+        0.0,
+        5.146093750000069,
+        3.2906250000000195,
+        0.7375000000000086
+      ]
+    },
+    {
+      "regime": "correlated",
+      "metric": "regional_domestic_cost",
+      "mean_difference": 0.20000000000000182,
+      "seed_sd": 0.28284271247462156,
+      "seed_t95": [
+        -0.15119561323403516,
+        0.5511956132340388
+      ],
+      "two_way_bootstrap95": [
+        -0.0399999999999968,
+        0.399999999999984
+      ],
+      "seed_differences": [
+        0.4000000000000036,
+        0.0,
+        0.4000000000000036,
+        0.4000000000000036,
+        -0.2000000000000018
+      ]
+    },
+    {
+      "regime": "correlated",
+      "metric": "shipment_total",
+      "mean_difference": 2.0,
+      "seed_sd": 2.8284271247461903,
+      "seed_t95": [
+        -1.5119561323403379,
+        5.511956132340337
+      ],
+      "two_way_bootstrap95": [
+        -0.4,
+        4.0
+      ],
+      "seed_differences": [
+        4.0,
+        0.0,
+        4.0,
+        4.0,
+        -2.0
+      ]
+    },
+    {
+      "regime": "correlated",
+      "metric": "advance_total",
+      "mean_difference": 2.0,
+      "seed_sd": 2.0,
+      "seed_t95": [
+        -0.483327996407533,
+        4.483327996407533
+      ],
+      "two_way_bootstrap95": [
+        0.4,
+        3.6
+      ],
+      "seed_differences": [
+        4.0,
+        0.0,
+        4.0,
+        2.0,
+        0.0
+      ]
+    },
+    {
+      "regime": "correlated",
+      "metric": "unmet_Indonesia",
+      "mean_difference": -0.271875,
+      "seed_sd": 2.6179126793831378,
+      "seed_t95": [
+        -3.5224429244312017,
+        2.9786929244312015
+      ],
+      "two_way_bootstrap95": [
+        -2.09390625,
+        1.89064453125
+      ],
+      "seed_differences": [
+        -1.671875,
+        0.0,
+        -3.375,
+        3.6875,
+        0.0
+      ]
+    },
+    {
+      "regime": "correlated",
+      "metric": "unmet_Philippines",
+      "mean_difference": 0.830078125,
+      "seed_sd": 2.7299755344063126,
+      "seed_t95": [
+        -2.559634212049406,
+        4.219790462049406
+      ],
+      "two_way_bootstrap95": [
+        -1.3659375,
+        2.7250585937499996
+      ],
+      "seed_differences": [
+        2.0,
+        0.0,
+        3.849609375,
+        -3.3984375,
+        1.69921875
+      ]
+    },
+    {
+      "regime": "correlated",
+      "metric": "unmet_Thailand",
+      "mean_difference": 0.039453125,
+      "seed_sd": 1.2061921891506215,
+      "seed_t95": [
+        -1.4582322911829144,
+        1.5371385411829146
+      ],
+      "two_way_bootstrap95": [
+        -0.9375,
+        1.078125
+      ],
+      "seed_differences": [
+        1.802734375,
+        0.0,
+        0.0,
+        0.0,
+        -1.60546875
+      ]
+    },
+    {
+      "regime": "correlated",
+      "metric": "cost_Indonesia",
+      "mean_difference": 0.9600000000000168,
+      "seed_sd": 3.539491488900651,
+      "seed_t95": [
+        -3.434859153716568,
+        5.3548591537166015
+      ],
+      "two_way_bootstrap95": [
+        -1.6,
+        3.5199999999998646
+      ],
+      "seed_differences": [
+        4.400000000000042,
+        0.0,
+        4.400000000000042,
+        -4.0,
+        0.0
+      ]
+    },
+    {
+      "regime": "correlated",
+      "metric": "cost_Philippines",
+      "mean_difference": -0.8,
+      "seed_sd": 3.264965543462926,
+      "seed_t95": [
+        -4.853990170693709,
+        3.2539901706937098
+      ],
+      "two_way_bootstrap95": [
+        -2.9599999999999147,
+        1.8399999999999381
+      ],
+      "seed_differences": [
+        -2.0,
+        0.0,
+        -4.2000000000000215,
+        4.400000000000042,
+        -2.200000000000021
+      ]
+    },
+    {
+      "regime": "correlated",
+      "metric": "cost_Thailand",
+      "mean_difference": 0.04000000000000035,
+      "seed_sd": 1.417039166713468,
+      "seed_t95": [
+        -1.719486517352778,
+        1.7994865173527785
+      ],
+      "two_way_bootstrap95": [
+        -1.1599999999999908,
+        1.2
+      ],
+      "seed_differences": [
+        -2.0,
+        0.0,
+        0.2000000000000018,
+        0.0,
+        2.0
+      ]
+    },
+    {
+      "regime": "correlated",
+      "metric": "loss_Indonesia",
+      "mean_difference": -1.7587500000000589,
+      "seed_sd": 22.795140484048428,
+      "seed_t95": [
+        -30.06265527304017,
+        26.545155273040052
+      ],
+      "two_way_bootstrap95": [
+        -17.987343749999496,
+        17.386445312500282
+      ],
+      "seed_differences": [
+        -12.318750000000056,
+        0.0,
+        -29.35000000000024,
+        32.875,
+        0.0
+      ]
+    },
+    {
+      "regime": "correlated",
+      "metric": "loss_Philippines",
+      "mean_difference": 7.500781249999909,
+      "seed_sd": 24.046608414092496,
+      "seed_t95": [
+        -22.35702669668251,
+        37.35858919668233
+      ],
+      "two_way_bootstrap95": [
+        -11.899374999998592,
+        24.330585937500764
+      ],
+      "seed_differences": [
+        18.0,
+        0.0,
+        34.29609374999967,
+        -29.584375000000257,
+        14.792187500000129
+      ]
+    },
+    {
+      "regime": "correlated",
+      "metric": "loss_Thailand",
+      "mean_difference": 0.4345312500000006,
+      "seed_sd": 10.647838998679351,
+      "seed_t95": [
+        -12.786507093330192,
+        13.655569593330194
+      ],
+      "two_way_bootstrap95": [
+        -8.175,
+        9.61652734375
+      ],
+      "seed_differences": [
+        16.02734375,
+        0.0,
+        0.20000000000000212,
+        0.0,
+        -14.0546875
+      ]
+    }
+  ],
+  "bootstrap_replicates": 2000,
+  "difference": "advance minus spot"
+}

@@ -1,0 +1,110 @@
+{
+  "format_version": 1,
+  "agents": [
+    "Indonesia",
+    "Philippines",
+    "Thailand"
+  ],
+  "observation_size": 36,
+  "action_size": 5,
+  "observation_features": [
+    "phase_pre_offer",
+    "phase_pre_accept",
+    "phase_spot_offer",
+    "phase_spot_accept",
+    "own_forecast",
+    "harvest_known",
+    "inventory_Indonesia",
+    "inventory_Philippines",
+    "inventory_Thailand",
+    "demand_Indonesia",
+    "demand_Philippines",
+    "demand_Thailand",
+    "normal_harvest_Indonesia",
+    "normal_harvest_Philippines",
+    "normal_harvest_Thailand",
+    "revealed_loss_Indonesia",
+    "revealed_loss_Philippines",
+    "revealed_loss_Thailand",
+    "commitment_Indonesia_to_Indonesia",
+    "commitment_Indonesia_to_Philippines",
+    "commitment_Indonesia_to_Thailand",
+    "commitment_Philippines_to_Indonesia",
+    "commitment_Philippines_to_Philippines",
+    "commitment_Philippines_to_Thailand",
+    "commitment_Thailand_to_Indonesia",
+    "commitment_Thailand_to_Philippines",
+    "commitment_Thailand_to_Thailand",
+    "incoming_offer_Indonesia",
+    "incoming_offer_Philippines",
+    "incoming_offer_Thailand",
+    "export_used_Indonesia",
+    "export_used_Philippines",
+    "export_used_Thailand",
+    "import_used_Indonesia",
+    "import_used_Philippines",
+    "import_used_Thailand"
+  ],
+  "treatment": "advance",
+  "training_seed": 2,
+  "batch_size": 128,
+  "completed_updates": 400,
+  "completed_episodes": 51200,
+  "environment_config": {
+    "stocks": [
+      12.0,
+      12.0,
+      15.0
+    ],
+    "normal_harvest": [
+      12.0,
+      12.0,
+      12.0
+    ],
+    "demand": [
+      22.0,
+      23.0,
+      24.0
+    ],
+    "countries": [
+      "Indonesia",
+      "Philippines",
+      "Thailand"
+    ],
+    "quantities": [
+      2.0,
+      4.0
+    ],
+    "export_capacity": 6.0,
+    "import_capacity": 8.0,
+    "price": 1.0,
+    "freight": 0.1,
+    "shortage_penalty": 10.0,
+    "observation_scale": 30.0
+  },
+  "ppo_settings": {
+    "algorithm": "independent_ppo",
+    "hidden_size": 64,
+    "learning_rate": 0.0003,
+    "clip_coefficient": 0.2,
+    "entropy_coefficient": 0.02,
+    "value_coefficient": 0.5,
+    "max_grad_norm": 0.5,
+    "epochs": 4,
+    "gamma": 1.0,
+    "gae_lambda": 1.0,
+    "reward_scale": 100.0,
+    "horizon": 4,
+    "torch_threads": 1,
+    "evaluation": "masked_argmax"
+  },
+  "initial_parameter_hash": "03ae040beda5f5d93f5c974a13e664eb0c2fa098d2b309b36e2c67517c589ab1",
+  "final_parameter_hash": "140d6ddaed3ab2933dc88396404ef3bf86803b21b1d6d62a8556235f8794796f",
+  "source_hashes": {
+    "env.py": "3978f439f7f7e36f6dd04df13644bcfcc745040cf710c150ba4b728cbad6c4f0",
+    "learning.py": "4350036300d2435c3f7ecf48baeaf59b3780ca71a59217b62b297ed532563753"
+  },
+  "torch_version": "2.7.1+cu126",
+  "numpy_version": "2.2.6",
+  "elapsed_seconds": 91.68079772600004
+}

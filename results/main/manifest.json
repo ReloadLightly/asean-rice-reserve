@@ -1,0 +1,78 @@
+{
+  "completed": true,
+  "training_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "configuration": {
+    "stocks": [
+      12.0,
+      12.0,
+      15.0
+    ],
+    "normal_harvest": [
+      12.0,
+      12.0,
+      12.0
+    ],
+    "demand": [
+      22.0,
+      23.0,
+      24.0
+    ],
+    "countries": [
+      "Indonesia",
+      "Philippines",
+      "Thailand"
+    ],
+    "quantities": [
+      2.0,
+      4.0
+    ],
+    "export_capacity": 6.0,
+    "import_capacity": 8.0,
+    "price": 1.0,
+    "freight": 0.1,
+    "shortage_penalty": 10.0,
+    "observation_scale": 30.0
+  },
+  "expected_updates": 400,
+  "expected_batch_size": 128,
+  "total_training_seasons": 512000,
+  "validation_per_regime": 128,
+  "evaluation_per_regime": 512,
+  "raw_evaluation_records": 14336,
+  "selected_scenario_seed": 2000000003,
+  "selection_rule": "median_absolute_difference_among_promises",
+  "evaluation_seconds": 121.95549539199965,
+  "python": "3.10.12",
+  "platform": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "dependencies": {
+    "numpy": "2.2.6",
+    "torch": "2.7.1",
+    "gymnasium": "0.29.1",
+    "pettingzoo": "1.24.3",
+    "scipy": "1.15.3",
+    "matplotlib": "3.9.4"
+  },
+  "source_hashes": {
+    "rice_reserve/__init__.py": "832366852bb7ca8842d3d278f15e26e04208a448303157e396330e605cbc38ac",
+    "rice_reserve/__main__.py": "cd2a13958cc1142255f10d25f3e3f5849ae92d76e88c43d98b6632dc2811de44",
+    "rice_reserve/baselines.py": "062999771fa3737ff7cbb337527028857c6c83d6ef2af9d1ee71c1ae8fb54fe6",
+    "rice_reserve/cli.py": "3bcac09f5ef68accc0378ed1e1f53c6a95af8d8a3dde5bb442ed53a2e588bd41",
+    "rice_reserve/env.py": "3978f439f7f7e36f6dd04df13644bcfcc745040cf710c150ba4b728cbad6c4f0",
+    "rice_reserve/experiment.py": "65405a01914f862df11c0c9858eb9d1da6a58c137acd1c25d3b336dc461eef66",
+    "rice_reserve/figures.py": "d5ceea9600a9e7c43adcdcc2ae72baa90ce944690c95bce9539ad839b6b763f8",
+    "rice_reserve/learning.py": "4350036300d2435c3f7ecf48baeaf59b3780ca71a59217b62b297ed532563753",
+    "rice_reserve/verify.py": "08b492d43e2a48f327c7b33e59b73a43422ab2ee613d3b818f593b9694511cc8",
+    "pyproject.toml": "d736075b2e77928f4582c116e45d12891dc1844dfb296c74e11e87c30c67d1bf",
+    "docs/protocol.md": "6afbce3ac2150fd58aa89b5b198fccc72e9e132198d1554d1480fb19ad1a81ad",
+    "data/country_inputs.json": "a6278335c0f425e69e94f3090035a46a6a5c0b476d023d6bf4b7c4230620a3a9"
+  },
+  "base_git_commit": "62094cd6c1cac07c5fc1a2f6b40a18de86ddedd0",
+  "inference": "deterministic masked argmax; final checkpoints; no test-based selection",
+  "uncertainty": "Paired seed t95 conditional on panel; stratified paired two-way bootstrap95, 2000 reps"
+}

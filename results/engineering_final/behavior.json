@@ -1,0 +1,149 @@
+[
+  {
+    "regime": "all",
+    "promise_episode_fraction": 1.0,
+    "advance_network_means_kt": {
+      "commitments_Indonesia_to_Philippines": 0.0,
+      "commitments_Indonesia_to_Thailand": 0.0,
+      "commitments_Philippines_to_Indonesia": 0.0,
+      "commitments_Philippines_to_Thailand": 2.0,
+      "commitments_Thailand_to_Indonesia": 1.625,
+      "commitments_Thailand_to_Philippines": 0.0,
+      "deliveries_Indonesia_to_Philippines": 0.0,
+      "deliveries_Indonesia_to_Thailand": 1.75,
+      "deliveries_Philippines_to_Indonesia": 1.75,
+      "deliveries_Philippines_to_Thailand": 2.25,
+      "deliveries_Thailand_to_Indonesia": 4.8125,
+      "deliveries_Thailand_to_Philippines": 0.0
+    },
+    "spot_delivery_means_kt": {
+      "deliveries_Indonesia_to_Philippines": 0.0,
+      "deliveries_Indonesia_to_Thailand": 2.0,
+      "deliveries_Philippines_to_Indonesia": 0.0,
+      "deliveries_Philippines_to_Thailand": 0.0,
+      "deliveries_Thailand_to_Indonesia": 2.0,
+      "deliveries_Thailand_to_Philippines": 0.0
+    },
+    "country": {
+      "Indonesia": {
+        "fraction_with_higher_loss_than_spot": 0.4375,
+        "fraction_with_higher_unmet_than_spot": 0.0,
+        "promise_seller_episode_fraction": 0.0,
+        "warning_fraction_among_seller_promises": null,
+        "realized_shock_fraction_among_seller_promises": null
+      },
+      "Philippines": {
+        "fraction_with_higher_loss_than_spot": 1.0,
+        "fraction_with_higher_unmet_than_spot": 1.0,
+        "promise_seller_episode_fraction": 1.0,
+        "warning_fraction_among_seller_promises": 0.4375,
+        "realized_shock_fraction_among_seller_promises": 0.53125
+      },
+      "Thailand": {
+        "fraction_with_higher_loss_than_spot": 0.6875,
+        "fraction_with_higher_unmet_than_spot": 0.09375,
+        "promise_seller_episode_fraction": 0.40625,
+        "warning_fraction_among_seller_promises": 0.0,
+        "realized_shock_fraction_among_seller_promises": 0.23076923076923078
+      }
+    }
+  },
+  {
+    "regime": "localized",
+    "promise_episode_fraction": 1.0,
+    "advance_network_means_kt": {
+      "commitments_Indonesia_to_Philippines": 0.0,
+      "commitments_Indonesia_to_Thailand": 0.0,
+      "commitments_Philippines_to_Indonesia": 0.0,
+      "commitments_Philippines_to_Thailand": 2.0,
+      "commitments_Thailand_to_Indonesia": 1.5,
+      "commitments_Thailand_to_Philippines": 0.0,
+      "deliveries_Indonesia_to_Philippines": 0.0,
+      "deliveries_Indonesia_to_Thailand": 2.0,
+      "deliveries_Philippines_to_Indonesia": 2.0,
+      "deliveries_Philippines_to_Thailand": 2.0,
+      "deliveries_Thailand_to_Indonesia": 4.75,
+      "deliveries_Thailand_to_Philippines": 0.0
+    },
+    "spot_delivery_means_kt": {
+      "deliveries_Indonesia_to_Philippines": 0.0,
+      "deliveries_Indonesia_to_Thailand": 2.0,
+      "deliveries_Philippines_to_Indonesia": 0.0,
+      "deliveries_Philippines_to_Thailand": 0.0,
+      "deliveries_Thailand_to_Indonesia": 2.0,
+      "deliveries_Thailand_to_Philippines": 0.0
+    },
+    "country": {
+      "Indonesia": {
+        "fraction_with_higher_loss_than_spot": 0.6875,
+        "fraction_with_higher_unmet_than_spot": 0.0,
+        "promise_seller_episode_fraction": 0.0,
+        "warning_fraction_among_seller_promises": null,
+        "realized_shock_fraction_among_seller_promises": null
+      },
+      "Philippines": {
+        "fraction_with_higher_loss_than_spot": 1.0,
+        "fraction_with_higher_unmet_than_spot": 1.0,
+        "promise_seller_episode_fraction": 1.0,
+        "warning_fraction_among_seller_promises": 0.25,
+        "realized_shock_fraction_among_seller_promises": 0.125
+      },
+      "Thailand": {
+        "fraction_with_higher_loss_than_spot": 0.625,
+        "fraction_with_higher_unmet_than_spot": 0.0,
+        "promise_seller_episode_fraction": 0.375,
+        "warning_fraction_among_seller_promises": 0.0,
+        "realized_shock_fraction_among_seller_promises": 0.0
+      }
+    }
+  },
+  {
+    "regime": "correlated",
+    "promise_episode_fraction": 1.0,
+    "advance_network_means_kt": {
+      "commitments_Indonesia_to_Philippines": 0.0,
+      "commitments_Indonesia_to_Thailand": 0.0,
+      "commitments_Philippines_to_Indonesia": 0.0,
+      "commitments_Philippines_to_Thailand": 2.0,
+      "commitments_Thailand_to_Indonesia": 1.75,
+      "commitments_Thailand_to_Philippines": 0.0,
+      "deliveries_Indonesia_to_Philippines": 0.0,
+      "deliveries_Indonesia_to_Thailand": 1.5,
+      "deliveries_Philippines_to_Indonesia": 1.5,
+      "deliveries_Philippines_to_Thailand": 2.5,
+      "deliveries_Thailand_to_Indonesia": 4.875,
+      "deliveries_Thailand_to_Philippines": 0.0
+    },
+    "spot_delivery_means_kt": {
+      "deliveries_Indonesia_to_Philippines": 0.0,
+      "deliveries_Indonesia_to_Thailand": 2.0,
+      "deliveries_Philippines_to_Indonesia": 0.0,
+      "deliveries_Philippines_to_Thailand": 0.0,
+      "deliveries_Thailand_to_Indonesia": 2.0,
+      "deliveries_Thailand_to_Philippines": 0.0
+    },
+    "country": {
+      "Indonesia": {
+        "fraction_with_higher_loss_than_spot": 0.1875,
+        "fraction_with_higher_unmet_than_spot": 0.0,
+        "promise_seller_episode_fraction": 0.0,
+        "warning_fraction_among_seller_promises": null,
+        "realized_shock_fraction_among_seller_promises": null
+      },
+      "Philippines": {
+        "fraction_with_higher_loss_than_spot": 1.0,
+        "fraction_with_higher_unmet_than_spot": 1.0,
+        "promise_seller_episode_fraction": 1.0,
+        "warning_fraction_among_seller_promises": 0.625,
+        "realized_shock_fraction_among_seller_promises": 0.9375
+      },
+      "Thailand": {
+        "fraction_with_higher_loss_than_spot": 0.75,
+        "fraction_with_higher_unmet_than_spot": 0.1875,
+        "promise_seller_episode_fraction": 0.4375,
+        "warning_fraction_among_seller_promises": 0.0,
+        "realized_shock_fraction_among_seller_promises": 0.42857142857142855
+      }
+    }
+  }
+]

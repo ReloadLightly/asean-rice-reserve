@@ -1,0 +1,11 @@
+treatment,threshold,validation_loss,validation_unmet
+spot,-4,84.1625,8.375
+spot,-2,80.06875,7.96875
+spot,0,83.92500000000001,8.375
+spot,2,101.25,10.125
+spot,4,101.25,10.125
+advance,-4,83.7875,8.3125
+advance,-2,79.7875,7.9375
+advance,0,83.92500000000001,8.375
+advance,2,101.25,10.125
+advance,4,101.25,10.125

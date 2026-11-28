@@ -1,0 +1,12 @@
+# Preserve generated artifact bytes so recorded SHA256s survive checkout.
+*.csv -text whitespace=cr-at-eol
+*.svg -text whitespace=-blank-at-eol
+*.pt binary
+*.png binary
+*.pdf binary
+
+# Reproducible source and metadata line endings on WSL and Windows.
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.toml text eol=lf
