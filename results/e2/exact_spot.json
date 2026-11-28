@@ -1,0 +1,18 @@
+{
+  "method": "Complete joint-offer and legal-acceptance probability marginalization",
+  "scope": "Secondary exact spot-only level check; no sampling or primary-estimand change",
+  "seconds": 14.987627643999986,
+  "input_sha256": {
+    "results/main/spot/seed_0/checkpoint.pt": "5b73dc3d0a0210a20c7503d446c0f6a9dbac7be9bb05d7777c774aa5c7f07123",
+    "results/main/spot/seed_1/checkpoint.pt": "82c628a528a654d7d979ef381ddf500f832068482f2e6821f288c5ed066be613",
+    "results/main/spot/seed_2/checkpoint.pt": "723ee3089ea6b7fbe7ae54918545aa709b7fd575eeb3877899a62f25fb58a2ab",
+    "results/main/spot/seed_3/checkpoint.pt": "42870a641f5bdcabe12ca0ab018162c90328d987ba2e8df6936a27c5fbebe772",
+    "results/main/spot/seed_4/checkpoint.pt": "46874330d1716936bb988a94b20275eb7fd9145ea8dedbf3b99601bb5f4d20c8"
+  },
+  "source_sha256": {
+    "e2/exact_spot.py": "5336a02d463374bc906f8c633d0ca64e28c436d6d01f087d718634c5ce5b8805",
+    "e2/engine.py": "9ffd5a3dc3b38dbee8ed67ff16b1eef9ff8084f3929a491a1a0740a42b880ae1",
+    "e2/scenarios.py": "4bb1cbabaa8884802c62a1c20a895f82e607007de4fac7064b4411d5745cd441",
+    "rice_reserve/env.py": "3978f439f7f7e36f6dd04df13644bcfcc745040cf710c150ba4b728cbad6c4f0"
+  }
+}

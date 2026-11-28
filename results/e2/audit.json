@@ -1,0 +1,67 @@
+{
+  "protocol_commit": "b43440b",
+  "e1_commit": "5dac1c0f75e11baa3efddee0c436de9fa2079c77",
+  "blocks": 64,
+  "python": "3.10.12",
+  "platform": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "packages": {
+    "torch": "2.7.1",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "pettingzoo": "1.24.3",
+    "gymnasium": "0.29.1",
+    "matplotlib": "3.9.4",
+    "pytest": "8.3.5"
+  },
+  "exact_modal_episodes_checked": 2080,
+  "verified_reference_cells": 15327,
+  "spot_sampled_minus_exact_kt": {
+    "0": -0.004472653185496611,
+    "1": 3.5352252590215016e-05,
+    "2": -0.0004888529525093332,
+    "3": 4.085140410126087e-05,
+    "4": 0.0001690622151429011
+  },
+  "comparison_manifest_sha256": "fbe7cb980fdce6422394c089954513eefd89c5f651a6c69b0aedde273db45ee6",
+  "source_hashes": {
+    "e2/PROTOCOL.md": "f930e959aeba4313cc9b58e63005678ea81d380f811bde3fbd34f5ac2c230b9d",
+    "e2/README.md": "dc0ece57b4e8e530e71213cf1b6d8082ba82457590615a50fe62147e4714bd7b",
+    "e2/__init__.py": "3050c5bd0c8eb3cffebd399bca7aa6206310b69689449ef8633820991e9cb5c5",
+    "e2/audit.py": "c4f55d14fd0f7fac040df4855b0be800fb7ded45b63d34d472c44724c30b1863",
+    "e2/compare.py": "e1a369c1bcaf748be3deb332a148ceee8c31f4ab585e7bdc1ba1f3d51b91eed2",
+    "e2/decision.py": "837f3c7193b3a604bfaf26dc867f00a4a2ac29bb5f39d432bc4490bf4b31bc02",
+    "e2/engine.py": "9ffd5a3dc3b38dbee8ed67ff16b1eef9ff8084f3929a491a1a0740a42b880ae1",
+    "e2/exact_spot.py": "5336a02d463374bc906f8c633d0ca64e28c436d6d01f087d718634c5ce5b8805",
+    "e2/modal.py": "1e38016075a262810ef30eed1322867f5b57a7961bf36111899e7db61c4d9f3b",
+    "e2/replicate.py": "439ef0cfd55813cc7675c3347156cfbabc80358723cbe278730c061f5cac53ae",
+    "e2/reproduce.sh": "d1772ee1436dd3b535b4775bce09e3882babf134d9f3d1910250d88e76f4158f",
+    "e2/scenarios.py": "4bb1cbabaa8884802c62a1c20a895f82e607007de4fac7064b4411d5745cd441"
+  },
+  "figure_hashes": {
+    "e2_decision.pdf": "e9010359ece626224028239788e5a389f9ab46b9a3e6d6d8b80f3d15db8f00b0",
+    "e2_decision.svg": "f25e35c4e01a2bcd783e0fc77410b3ec2b249d03f0cb902eb2eac577ba6c1e84",
+    "e2_decision.png": "cbc24852a4f4f6cfbf47db10e6fc7eb8175b57cc6c741a4f5d4d61846201021f"
+  },
+  "result_hashes": {
+    "accumulator.npz": "7ab8a51e7f857981ad9702d392a6740dd64de38a9abe70f5bcb888b2dbe07d90",
+    "atom_means.npz": "6b73f9b5d771c13f63250ac95dff9a8e2a609567b5872ecad32801769d64fbc6",
+    "block_metrics.csv": "d7d0d0ee7cefd8049404bc3e65a026727af65314770553bc26d178839b82a9a2",
+    "checkpoint_contrasts.csv": "76d86af94be4869b660f027dfcd00551b0f430d24734c323af48ec65a1c21f74",
+    "checkpoint_summary.csv": "fca0dabf0cad5056285fe5a3736a5ad67dc3b975186e7c1160bb50a1c949026f",
+    "coverage.csv": "3c88e14cb602a14b40680df0f210a1bc661bc07edcf69bb17ddb3dd6cc9703d1",
+    "decision.csv": "3882f58c86c5538523638543ce085fd59e60befdfa1115182a05377c1b71eb58",
+    "decision.json": "f88f90660f6587395603349cc6b5a89424c84e28244ba91ac9a128a373801023",
+    "decision_contrasts.csv": "cd63beb3afd9b2fbb59f4754be10586dd73e881877af0934d29dff9e14af4d8d",
+    "e1_replication.json": "c7a22353bcf69a258f04765aae2fcfc70756ec39cd088e42fc1025fca1603823",
+    "exact_spot.csv": "d44a64c4e62ccdfda52cd3a77053d2e0b69e6d6fa40c3cc05da61eee4b8d867c",
+    "exact_spot.json": "21bf27b2e5745fedc1e5d4cf16e357e19efed2d44cdfa1c1474977fcd450b4ec",
+    "information_use.csv": "825f767e22305398fd0bb5ea87e1eda609dad4069c2e012e26287a723c463eff",
+    "institution_contrasts.csv": "3585d5effbf00146b1074e988d915889b1aeef57d0f9d23a3ce08dc2830853e2",
+    "modal_probability_response.csv": "8a8080f27d05af4cce940ded1064e03f1de13623ed87bf735929705f6945c0da",
+    "modal_support.csv": "2d1ef7dab16c77d9267137612e4607e2f99eeaaa60e3c853eb8f2c83e72fb919",
+    "run_manifest.json": "fbe7cb980fdce6422394c089954513eefd89c5f651a6c69b0aedde273db45ee6",
+    "seed_summary.csv": "5a8276c13e2fd1dedabac17f02392ce02bdb88a676bda32a520701f32136eebc",
+    "summary.json": "05dd02f469e271dac13b0cfc9a9221d7ae073e5f2ddc44ec78c19064742126e5",
+    "support.csv": "ebf3ea06f5b308008cd84593a5afc66f6d7a2f7b8c536f7355e3be09ef73a2c0"
+  }
+}

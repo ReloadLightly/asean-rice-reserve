@@ -4,9 +4,11 @@
 *.pt binary
 *.png binary
 *.pdf binary
+*.npz binary
 
 # Reproducible source and metadata line endings on WSL and Windows.
 *.py text eol=lf
 *.md text eol=lf
 *.json text eol=lf
 *.toml text eol=lf
+*.sh text eol=lf

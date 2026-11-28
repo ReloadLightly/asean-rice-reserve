@@ -1,10 +1,12 @@
 # Can governments insure one another with rice promises?
 
-**ASEAN Rice Reserve · E1 · Working paper and executable research artifact**
+**ASEAN Rice Reserve · Two experiments with autonomous governments**
 
 ## Abstract
 
-When national governments control rice stocks and face uncertain harvests, does allowing voluntary, binding supply commitments before a crisis reduce shortages relative to negotiating only afterwards? We train three independent national PPO policies in a conserved-inventory PettingZoo game, comparing spot trading with the same spot market plus advance contracts. Five paired training seeds each receive 51,200 seasons per treatment; final policies face the same 1,024 held-out shock paths. Advance access increases mean regional unmet demand from **10.641 to 11.541 kt** (paired difference +0.899; 95% seed-t interval -0.324 to 2.122). Four seed pairs worsen and one ties. Every final deterministic policy triple follows a fixed action sequence across the held-out panel: adaptive risk sharing was not learned at this budget. A validation-tuned threshold rule performs substantially better than either learned treatment. The result concerns a synthetic reserve-scale economy with fixed prices and perfect enforcement; it is not an estimated effect of APTERR in practice.
+When national governments control rice stocks and face uncertain harvests, does allowing voluntary, binding supply commitments before a crisis reduce shortages relative to negotiating only afterwards? We train three independent national PPO policies in a conserved-inventory PettingZoo game, comparing spot trading with the same spot market plus advance contracts. Five paired training seeds each receive 51,200 seasons per treatment; final policies face the same 1,024 held-out shock paths. Advance access increases mean regional unmet demand from **10.641 to 11.541 kt** (paired difference +0.899; 95% seed-t interval -0.324 to 2.122). Four seed pairs worsen and one ties. Every final deterministic policy triple follows a fixed action sequence across the held-out panel: the governments did not adjust their most probable decisions to the shock or forecast. A validation-tuned threshold rule performs substantially better than either learned treatment. The result concerns a synthetic reserve-scale economy with fixed prices and perfect enforcement; it is not an estimated effect of APTERR in practice.
+
+**Follow-up (E2).** The action probabilities underneath those fixed decisions do respond to scarcity and commitments. Against a control that samples the same ordinary trading tendencies using only legal choices, the five advance policies reduced regional unmet demand by **1.25 tonnes per season**, about 0.011% of the control mean. The spot estimate was **0.21 tonnes more** unmet demand, with an interval spanning zero. Most of the improvement over deterministic execution came from sampling itself. [E2 results and decision figure](#8-do-the-governments-use-information-when-they-sample-their-actions)
 
 ## 1. Motivation and institutional grounding
 
@@ -137,13 +139,61 @@ Replay it locally, with no retraining or API calls:
 
 ## 7. Interpretation and limits
 
-The substantive negative finding is a failure of decentralized learning in this setting. Permission to commit creates more trades and sometimes redundant obligations, without producing adaptive insurance at the chosen training budget. The aggregate comparison cannot separate a poor learned policy from a poor institution. The much better threshold benchmark shows that physical scarcity alone does not explain the PPO results; the planner’s remaining shortages show that trading cannot remove every correlated-shock deficit.
+The substantive negative finding is a failure of decentralized learning in this setting. Permission to commit creates more trades and sometimes redundant obligations, without producing adaptive insurance under deterministic execution. The aggregate comparison cannot separate a poor learned policy from a poor institution. The much better threshold benchmark shows that physical scarcity alone does not explain the PPO results; the planner’s remaining shortages show that trading cannot remove every correlated-shock deficit.
 
 The fixed price matters. After a favorable warning, the synthetic probability of being hit is 7/22. For an Indonesian or Thai exporter promising 2 kt without offsetting imports or later replacement, the expected extra shortage penalty is `10 × 2 × 7/22 = 6.36`, against receipts of 2. A spot export from a known surplus can avoid that risk. Higher negotiated prices, contingent quantities, stronger forecasts or repeated relationships could change the incentives; none is tested here.
 
 This first study does not establish a Nash equilibrium or PPO convergence. It tests a fixed training budget, one reward/price regime, one forecast quality and one capacity setting. The institutional contrast includes the extra advance bargaining opportunity. Five training seeds give limited precision; policies are evaluated within the same synthetic distribution, without cross-seed partner matching. Enforcement is perfect, stocks are assumed available, harvests become public, and each season ends without a value for retained rice. The planner relaxes consent and message limits. Country names identify the earmark source, not empirical estimates of national behavior. These limits constrain the result rather than making a negative result uninformative.
 
-## 8. Reproduce and inspect
+## 8. Do the governments use information when they sample their actions?
+
+E2 reopens the ten frozen E1 checkpoints. A government can choose the same most probable offer in every season and still adjust its willingness to make that offer as harvests change. To test whether the adjustment helps anyone, we compare three ways of executing each policy on every one of the model’s 208 possible harvest and forecast combinations, weighted by its exact probability.
+
+The first execution chooses the most probable legal action. The second samples from the actor’s full probabilities. The third samples from a control fitted on independent seasons, averaging the actor’s probabilities separately for each country, stage and exact set of legal actions. For example, the control can learn how often this Indonesian policy usually buys both offers when both are legal. Its purchase probability in that situation is fixed whether Indonesia already has enough rice or faces a shortfall. Both sampling methods and both treatments use the same underlying uniform random numbers to draw their actions. All stocks, prices, forecasts, transport rules, and network weights come from E1. [Protocol committed before evaluation](e2/PROTOCOL.md) · [Exact scenario probabilities](results/e2/support.csv).
+
+**Regional shortages.** Sampling makes the largest difference in the advance treatment. The learned probabilities reduce shortages by 195.2 tonnes per season relative to always taking the most probable action. The mask-only control achieves 194.0 tonnes of that reduction on its own. The remaining difference measures what the policies gained or lost by using information beyond legal choices.
+
+| Treatment | Highest probability (kt) | Learned sampling (kt) | Mask only (kt) | Learned − mask only (tonnes) | MC interval (tonnes) | Training-seed interval (tonnes) |
+|---|---:|---:|---:|---:|---:|---:|
+| Spot | 10.5833 | 10.5784 | 10.5782 | +0.21 | [-0.10, +0.51] | [-0.37, +0.78] |
+| Advance + spot | 11.4833 | 11.2881 | 11.2894 | -1.25 | [-1.83, -0.67] | [-2.41, -0.09] |
+
+The E1 panel means (10.641 and 11.541 kt) reproduce. The table instead integrates over the exact population, giving slightly different modal means. All ten modal action sequences remain constant across that entire population. For the sampled estimates we used 64 independent blocks, 5,242,880 reference seasons, and 8,519,680 stochastic evaluation seasons. Each block refits the control and makes 32 evaluation draws per scenario. The largest of the ten nominal 95% Monte Carlo half-widths for the paired regional effect was 1.32 tonnes (target 2). The 95% Monte Carlo (MC) intervals above describe these fixed checkpoints and adjust for the four planned precision checks. The separate 95% training-seed intervals describe variation over the five checkpoint pairs. [Exact enumeration](results/e2/exact_spot.csv) also gives the stochastic spot outcomes without action-sampling error. [All checkpoint levels](results/e2/checkpoint_summary.csv) · [Paired differences and MC errors](results/e2/checkpoint_contrasts.csv).
+
+| Learned minus mask only, tonnes per season | Seed 0 | Seed 1 | Seed 2 | Seed 3 | Seed 4 |
+|---|---:|---:|---:|---:|---:|
+| Spot | +0.13 | +0.14 | -0.22 | -0.01 | +0.99 |
+| Advance | -0.51 | -2.08 | -1.72 | -1.94 | -0.01 |
+
+**National outcomes.** Negative values mean that observing the economic state lowered the quantity in that column. A government’s loss counts its own shortage, purchase costs, freight and sale receipts. Each contrast changes the behavior of all three governments together.
+
+| Country | Spot shortage change (tonnes) | Advance shortage change (tonnes) | Spot national loss change | Advance national loss change |
+|---|---:|---:|---:|---:|
+| Indonesia | +0.00 | -0.07 | +0.00009 | -0.00133 |
+| Philippines | +0.16 | -0.49 | +0.00155 | -0.00462 |
+| Thailand | +0.05 | -0.69 | +0.00047 | -0.00650 |
+
+With advance trading, the Philippines and Thailand accounted for almost all of the measured shortage reduction. Both also reduced their national loss, with Monte Carlo intervals below zero for these fixed checkpoints. Indonesia’s estimated change was smaller and its interval includes zero. Across training seeds, the interval for each country’s national loss includes zero in both treatments. [Country estimates and both uncertainty measures](results/e2/seed_summary.csv).
+
+**One decision.** In the episode from Figure 3, Indonesia held 18 kt against demand of 22. The Philippines and Thailand each offered another 2 kt at spot. We kept both offers, forecasts, harvests and legal choices fixed and varied whether Indonesia already had 4 kt of imports under contract. Without the contracts, seed 0 bought both offers with probability **99.4984%**. With the contracts, when declining would have met demand exactly, that probability rose to **99.5021%**. Expected spot imports increased by 74 kg. Indonesia’s expected national loss in the covered state was 8.789, compared with 4.400 for declining. Expected regional unmet demand was 3.992 kt, compared with 1 kt for declining. Against the fitted mask-only policy in the covered state, the learned distribution increased expected regional shortage by 1.38 tonnes and Indonesia’s loss by 0.00189 cost units. The signed imports barely changed this government’s willingness to buy.
+
+![Indonesia’s need, probability of accepting both offers, and resulting national and regional outcomes](figures/e2_decision.svg)
+
+**Figure 4.** Indonesia faces two offers under four feasible combinations of harvest loss and signed imports. Every plotted state permits the same four responses. The consequences of each action come from settling it in the E1 environment. The mask-only distribution is fixed across the four states for a given checkpoint and reference fit. Seed 0 had 4,926–5,102 matching visits in each 8,192-season reference fit. Seeds 1, 3 and 4 required the fallback in 62, 64 and 64 of 64 fits, respectively. Their control comparisons in these constructed histories are particularly uncertain. [Decision evidence](results/e2/decision.json) · [Download PNG](figures/e2_decision.png).
+
+**Information and coverage.** Probabilities moved even on the constant modal paths. The largest within-mask action-probability range was 3.15 percentage points for Thailand’s spot offer in seed 4. All five alternatives were legal in every scenario. Control cells average probability vectors from 8,192 independent reference episodes per checkpoint per fit. A cell with one visit uses that vector. An unseen mask uses its country-stage mean restricted to legal actions, with uniform legal probabilities if needed. Unseen cells accounted for 0.0017% of probability-weighted decisions during mask-only execution. The same fallback can carry much more weight in a deliberately constructed decision, as Figure 4 shows. [Within-mask variation](results/e2/modal_probability_response.csv) · [Coverage by mask and checkpoint](results/e2/coverage.csv).
+
+The comparisons describe these archived governments in one synthetic economy. The small regional differences depend on the treatment and partner policies. Finite reference fits, very rare masks and five training seeds limit what can be inferred about other trained governments. E2 measures sensitivity at deployment. Establishing when it arose would require earlier checkpoints.
+
+To reproduce E2 from the checkout using the Python environment below, run
+
+```bash
+bash e2/reproduce.sh artifacts/e2-reproduction
+```
+
+The command also verifies the published E1 results in a temporary copy. The [E2 file guide](e2/README.md) describes the per-checkpoint estimates, fitted controls, decision evidence and checks.
+
+## 9. Reproduce and inspect E1
 
 Python 3.10.12 was used in the WSL checkout. The implementation uses CPU PyTorch only; this Codex-assisted workflow requires no paid model APIs, model credentials or hosted compute. Dependencies are pinned in [pyproject.toml](pyproject.toml), and executed versions and source hashes are in the manifest. Install a CPU wheel in a fresh environment:
 
