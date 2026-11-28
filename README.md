@@ -1,12 +1,14 @@
 # Can governments insure one another with rice promises?
 
-**ASEAN Rice Reserve · Two experiments with autonomous governments**
+**ASEAN Rice Reserve · Three experiments with autonomous governments**
 
 ## Abstract
 
 When national governments control rice stocks and face uncertain harvests, does allowing voluntary, binding supply commitments before a crisis reduce shortages relative to negotiating only afterwards? We train three independent national PPO policies in a conserved-inventory PettingZoo game, comparing spot trading with the same spot market plus advance contracts. Five paired training seeds each receive 51,200 seasons per treatment; final policies face the same 1,024 held-out shock paths. Advance access increases mean regional unmet demand from **10.641 to 11.541 kt** (paired difference +0.899; 95% seed-t interval -0.324 to 2.122). Four seed pairs worsen and one ties. Every final deterministic policy triple follows a fixed action sequence across the held-out panel: the governments did not adjust their most probable decisions to the shock or forecast. A validation-tuned threshold rule performs substantially better than either learned treatment. The result concerns a synthetic reserve-scale economy with fixed prices and perfect enforcement; it is not an estimated effect of APTERR in practice.
 
 **Follow-up (E2).** The action probabilities underneath those fixed decisions do respond to scarcity and commitments. Against a control that samples the same ordinary trading tendencies using only legal choices, the five advance policies reduced regional unmet demand by **1.25 tonnes per season**, about 0.011% of the control mean. The spot estimate was **0.21 tonnes more** unmet demand, with an interval spanning zero. Most of the improvement over deterministic execution came from sampling itself. [E2 results and decision figure](#8-do-the-governments-use-information-when-they-sample-their-actions)
+
+**Learning when to buy (E3).** Training only the final buyer on its national reward improved Indonesia’s and Thailand’s purchasing decisions. The two countries saved on unnecessary imports and left more rice with their suppliers. Across all three focal roles, the share of consequential decisions that were nationally optimal rose from **60.4% to 96.1%** with familiar partners. The gains carried over to new pairings of familiar partners. With entirely held-out partners, only the Philippines received offers and its archived buyer was already optimal. [E3 results](#9-can-one-government-learn-when-to-buy)
 
 ## 1. Motivation and institutional grounding
 
@@ -193,7 +195,67 @@ bash e2/reproduce.sh artifacts/e2-reproduction
 
 The command also verifies the published E1 results in a temporary copy. The [E2 file guide](e2/README.md) describes the per-checkpoint estimates, fitted controls, decision evidence and checks.
 
-## 9. Reproduce and inspect E1
+## 9. Can one government learn when to buy?
+
+E3 gives one government control of its final spot acceptance. Archived policies fix every earlier decision and both partners’ simultaneous choices. Prices, transport capacity and settlement follow the E1 rules. We rotate the learning role through the three countries. A neural network with two hidden layers estimates national reward for each legal action from the focal observation. Only the **chosen** action receives a reward target. During training the buyer explores legal actions and receives its terminal reward. A second learner estimates mean reward for each action using only the legal mask. Each receives 65,536 national rewards. Training uses five independent seeds per country and both trading treatments. No learner sees a foregone payoff or an answer from the reference. [Protocol committed before training](e3/PROTOCOL.md).
+
+A lineup assigns archive seeds to the two partners in their original country order. For example, when Indonesia learns, **02** means the Philippines uses seed 0 and Thailand seed 2. Training sees 00 and 22. Evaluation adds 02 and 20, which recombine familiar partners, and 33 and 44, which use entirely held-out partner policies. The focal government always uses its seed-0 archived policy up to the last decision.
+
+**What was attainable?** For each specified lineup and institution, we settle every legal final action on all 208 weighted scenarios. We group histories by the focal government’s complete observation and mask, average the national loss of each action **within that group**, then choose the lowest loss. This respects a government’s uncertainty about whether another buyer is simultaneously accepting one of its exports. Choosing any tied optimum earns full credit. When reporting the reference’s effect on suppliers we mix equally across tied best actions.
+
+Indonesia supplies a hand check. Its 18 kt on hand face demand of 22 kt and two spot offers of 2 kt each. With no signed imports, national losses from declining, buying just from the Philippines, buying just from Thailand, and buying both are **40, 22.2, 22.2, 4.4**. With 4 kt already contracted the same actions cost **4.4, 6.6, 6.6, 8.8**. The reference selects both in the first case and neither in the second. The tests also cover indistinguishable observations with different simultaneous exports. [Reference and accounting tests](tests/test_e3_evaluate.py).
+
+**Natural seasons.** The table averages the three focal roles equally. Each role faces both lineups and both treatments within each partner group. A choice is consequential when at least two legal actions give different expected national losses given the buyer’s information. Excess loss is the difference from the best attainable decision in synthetic national cost units, averaged over **all** seasons, including forced passes.
+
+| Partner exposure | Seasons with a consequential choice | Excess loss, archived | Excess loss, mask only | Excess loss, full observation | Regional unmet, archived → full (kt) |
+|---|---:|---:|---:|---:|---:|
+| Familiar (00, 22) | 50.0% | 0.642 | 0.642 | 0.044 | 11.792 → 11.350 |
+| New pairings (02, 20) | 58.3% | 0.642 | 1.431 | 0.044 | 11.792 → 11.364 |
+| Held-out partners (33, 44) | 16.7% | 0.000 | 1.136 | 0.054 | 10.569 → 10.568 |
+
+With familiar partners, every learner bought when it began short and had an offer. Indonesia declined all offers in **84.9%** of initially covered decisions and Thailand in **100%**. Their archived buyers always bought in those states. The Philippines already made the nationally optimal choice throughout familiar play, including buying when an outgoing spot shipment would leave it short. Across the three roles the full learner chose a national optimum in **96.1%** of consequential decisions with familiar partners and **96.7%** with new pairings. All five seeds improved on the archived buyer in the pooled familiar comparison. The five training-seed means for familiar excess loss ranged from 0 to 0.057 cost units. Evaluation covers the full weighted scenario distribution and uses deterministic actions, so these estimates have no evaluation sampling error. [Outcomes and seed-level uncertainty](results/e3/pooled_results.csv) · [Individual seeds](results/e3/pooled_by_seed.csv).
+
+![Excess national loss by focal government and frozen partner lineup for the archive, mask-only learner, and full-observation learner](figures/e3_regret.svg)
+
+**Figure 5.** Each cell averages the two trading treatments. A dash marks a lineup where the focal country never had a consequential choice. Indonesia and Thailand received no spot offers from the entirely held-out partner policies. The Philippines was the only test of transfer to those partners. Its archived actor attained zero excess loss in both lineups. The Philippines had seen offers only from Thailand during training. Accepting an Indonesian offer in lineup 33 required an action that had never received a sampled reward. Four learner seeds nevertheless matched the archive throughout. Seed 3 declined Indonesia’s 2 kt offer whenever the Philippines was initially covered under advance trading in lineup 33. It held 24 kt against demand of 23, but simultaneously exported 2 kt to Indonesia. Declining the reciprocal purchase left 1 kt unmet and raised national loss from 0.4 to 8.2 on those decisions. Across all five seeds and held-out contexts, excess Philippine loss averaged **0.163** for the full learner and **3.408** for the mask-only learner. [Results by country, lineup, treatment and shock regime](results/e3/evaluation.csv).
+
+**Balanced challenges.** Fifteen of the 36 country × lineup × treatment combinations contained offers both when the buyer was short and when it was covered. Within each of these combinations we give the two groups equal weight. On the six familiar combinations, learned excess loss averaged **0.062**, compared with **1.283** for both the archive and the mask-only learner. On the seven recombined combinations the corresponding means were **0.053, 1.100 and 2.214**. On the two held-out combinations, both Philippine, they were **0.390, 0.000 and 6.400**. These figures measure decisions when a buyer has a choice. The natural-season table gives the frequency and population impact of those opportunities. [Challenge coverage](results/e3/challenge_availability.csv).
+
+**Who gained?** Each row below replaces only the named buyer. Changes are relative to its archived actor per natural season, averaging all six lineups, both treatments and five training seeds. A negative shortage change means people in that country received more rice.
+
+| Retrained buyer | Change in buyer’s national loss | Indonesia shortage (kt) | Philippine shortage (kt) | Thai shortage (kt) | Regional shortage (kt) |
+|---|---:|---:|---:|---:|---:|
+| Indonesia | −0.890 | 0 | −0.308 | −0.311 | −0.619 |
+| Philippines | +0.054 | −0.008 | +0.007 | 0 | −0.001 |
+| Thailand | −0.306 | 0 | −0.250 | 0 | −0.250 |
+
+Indonesia’s better decisions saved purchase costs while its own shortage stayed the same. In the **29.1%** of its natural seasons where its choice strictly improved on the archived choice in expected national loss, shortages fell by an average **1.059 kt** in the Philippines and **1.069 kt** in Thailand. Thailand improved its choice in **13.9%** of its seasons. In those seasons its own shortage stayed the same and Philippine shortages fell by **1.800 kt**. No country’s shortage increased on either buyer’s improving decisions. The Philippine learner had no strictly improving choice relative to its archive. Its occasional costly refusals kept more rice in Indonesia at the expense of Philippine households. [Paired shortage changes on improving decisions](results/e3/spillovers.csv).
+
+**The same season, three outcomes.** In the prespecified E1 season, Indonesia already had exactly enough rice through two signed 2 kt imports. Its archived buyer accepted both additional 2 kt spot offers. The seed-0 learner kept the Philippine offer and declined Thailand’s. Indonesia saved 2.2 cost units and still met demand. Thailand kept the 2 kt and eliminated its 1 kt shortage. Philippine unmet demand stayed at 3 kt. The reference would also decline the Philippine offer, reducing that country’s shortage to 1 kt.
+
+| Indonesian spot choice | Indonesian national loss | Indonesia unmet (kt) | Philippines unmet (kt) | Thailand unmet (kt) | Region unmet (kt) |
+|---|---:|---:|---:|---:|---:|
+| Archived · buy both | 8.8 | 0 | 3 | 1 | 4 |
+| Learned · buy from the Philippines | 6.6 | 0 | 3 | 0 | 3 |
+| Attainable · decline both | 4.4 | 0 | 1 | 0 | 1 |
+
+The replay shows a partially corrected decision. The comparison over all seasons establishes how often the change helped. The archived suppliers never respond to a change in the buyer’s policy, and the finite synthetic economy supports few partner behaviors. This experiment measures a single government’s ability to adapt its final purchase with those partners fixed. The full and mask-only learners also use different value estimators. Pooling identical observations across the four contexts within each partner group gave the same attainable national loss as optimizing each context separately, for all three countries. [Shared-policy check](results/e3/shared_reference.csv).
+
+This command replays the matched season from the published checkpoint and prints all three national accounts.
+
+```bash
+.venv310/bin/python -m e3.episode --output results/e3
+```
+
+The following command reproduces training, exact evaluation, the matched season, the figure and the independent audit using the existing CPU environment.
+
+```bash
+bash e3/reproduce.sh artifacts/e3-reproduction
+```
+
+All 66 repository tests passed. A second settlement implementation independently reproduced the 612 population outcome rows across 36 contexts, and the E1 and E2 archive hashes matched their published certificates. [Verification](results/e3/audit.json) · [Run and data guide](e3/README.md) · [Full country, lineup and treatment results](results/e3/evaluation.csv) · [Matched season with all three national accounts](results/e3/matched_season.json).
+
+## 10. Reproduce and inspect E1
 
 Python 3.10.12 was used in the WSL checkout. The implementation uses CPU PyTorch only; this Codex-assisted workflow requires no paid model APIs, model credentials or hosted compute. Dependencies are pinned in [pyproject.toml](pyproject.toml), and executed versions and source hashes are in the manifest. Install a CPU wheel in a fresh environment:
 

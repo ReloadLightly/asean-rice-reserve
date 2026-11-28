@@ -1,0 +1,15 @@
+{
+  "base_commit": "4689208cb48faac5131d9726715d6ac981e9be08",
+  "certificate_sha256": {
+    "E1": "e58de3dcf21b4a34f04b64f041c0ccd3cecff9be360eb4685b2877d6f1c44a6a",
+    "E2": "fcabb83d219f261f392f086f01dbb4611c28e427ba36f22e58491539ec49228b"
+  },
+  "verified_counts": {
+    "e1_results": 42,
+    "e1_sources": 12,
+    "e2_sources": 12,
+    "e2_figure_formats": 3,
+    "e2_top_level_results": 20,
+    "e2_comparison_files_including_controls": 651
+  }
+}
