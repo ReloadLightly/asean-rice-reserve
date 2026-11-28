@@ -1,0 +1,35 @@
+{
+  "protocol": "5be580a",
+  "panel_seed": 4102026,
+  "n_draws": 1024,
+  "unique_scenarios": 64,
+  "paired_traces": 3072,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "episodes_per_pair": 65536,
+  "source_sha256": {
+    "e4/PROTOCOL.md": "4aa19892357298ae69277ca320a4dccdd3bbfc7559bab181ef293683d972674c",
+    "e4/env.py": "a4c12d661c358deed16ede8b996b2000bea93f29325bde6a448704ca37ded68c",
+    "e4/train.py": "2205aaaca2c3a934cab5c65df962500d8af56129f6ad5debb192f49045ac21c4",
+    "e4/evaluate.py": "153db4fe11ce160a3382de13d721604a833d9a1e73dd1eab011976693ff5bf66",
+    "e4/report.py": "3803f8f25ed90739f92d593fe908505e6bc68915da2868dd4f22c671021e70e2"
+  },
+  "checkpoint_sha256": {
+    "training/commercial/seed_0/checkpoint.json": "8fb24568205ff7805314d9ffe5f115fba1c06c2c391f0d3b1846985a9828d98a",
+    "training/standby/seed_0/checkpoint.json": "dd44b926f82aed9593408daae79930cba0b866526c76acd55ee0a1e823975315",
+    "training/commercial/seed_1/checkpoint.json": "47ca8aeb1e505d41f997a426f8eb6beebea7369cca1e1abd346ab6ce5f959e5d",
+    "training/standby/seed_1/checkpoint.json": "6712e6135fc18520e71bc1793a8d51fb439ed5ab563160bbb19e7bd2f50d1b13",
+    "training/commercial/seed_2/checkpoint.json": "f1ba4a8fd7be0f1fadecce46a594bfe893e3b166a9fe23c78271b3a4056bab94",
+    "training/standby/seed_2/checkpoint.json": "8bce11840827d5f0cb8c1a1a56fc0225304c465b25eba14e9d0595f500b0a0c6",
+    "training/commercial/seed_3/checkpoint.json": "cb68f0011069411b10b8fe6daae850ae343fcb9ffd1cc0537eeede1bcb22604d",
+    "training/standby/seed_3/checkpoint.json": "649260b60d21c011a8abbfb40490e9842f3836d37a8b281a05e40154e96eee5f",
+    "training/commercial/seed_4/checkpoint.json": "49b24019a18d6e1d5f38fc93227afbd0f68d48ece9ca3dbc82ac074320ff0f3d",
+    "training/standby/seed_4/checkpoint.json": "73b37e201e6cde1c2f3bb828e63137bfe17b448aafab6f06b204ba17d62836c2"
+  },
+  "trace_sha256": "73c3902da794e342172be17d6015ba99850c7a12dec2b8b35a11edb9e2511146"
+}

@@ -1,0 +1,80 @@
+{
+  "format_version": 1,
+  "regime": "commercial",
+  "training_seed": 4,
+  "settings": {
+    "planned_episodes": 65536,
+    "epsilon_initial": 1.0,
+    "epsilon_final": 0.1,
+    "anneal_fraction": 0.75,
+    "checkpoint_interval": 8192
+  },
+  "completed_episodes": 65536,
+  "delay_counts": {
+    "0": 16339,
+    "7": 16524,
+    "21": 16382,
+    "42": 16291
+  },
+  "scenario_stream_digest": "8130f731b2ff38341eafccbafece2758e0f11fd2c11e5ec75485c0600f8f43de",
+  "source_sha256": {
+    "e4/train.py": "2205aaaca2c3a934cab5c65df962500d8af56129f6ad5debb192f49045ac21c4",
+    "e4/env.py": "a4c12d661c358deed16ede8b996b2000bea93f29325bde6a448704ca37ded68c",
+    "e4/PROTOCOL.md": "4aa19892357298ae69277ca320a4dccdd3bbfc7559bab181ef293683d972674c"
+  },
+  "elapsed_seconds": 62.70385487800013,
+  "python_version": "3.10.12",
+  "algorithm": "independent on-policy every-stage Monte Carlo sample means of raw own terminal reward",
+  "seed_scheme": "SHA256 compact JSON [20261128,4,stream,seed]; PH/VN action streams append regime",
+  "observation_keys": "env.state_key derived from own observable view, plus stage and exact legal choices",
+  "deployment": "greedy lowest-code tie; unseen state uses observed pooled means by country/stage/exact legal set",
+  "occupancy": {
+    "PH": {
+      "ph_sign": {
+        "observed_states": 32,
+        "legal_state_actions": 32,
+        "sampled_state_actions": 32,
+        "sampled_decisions": 65536
+      },
+      "ph_order0": {
+        "observed_states": 96,
+        "legal_state_actions": 384,
+        "sampled_state_actions": 384,
+        "sampled_decisions": 65536
+      },
+      "ph_call7": {
+        "observed_states": 576,
+        "legal_state_actions": 576,
+        "sampled_state_actions": 576,
+        "sampled_decisions": 65536
+      },
+      "ph_order7": {
+        "observed_states": 1581,
+        "legal_state_actions": 5364,
+        "sampled_state_actions": 4990,
+        "sampled_decisions": 65536
+      }
+    },
+    "VN": {
+      "vn_offer": {
+        "observed_states": 16,
+        "legal_state_actions": 16,
+        "sampled_state_actions": 16,
+        "sampled_decisions": 65536
+      },
+      "vn_list0": {
+        "observed_states": 16,
+        "legal_state_actions": 48,
+        "sampled_state_actions": 48,
+        "sampled_decisions": 65536
+      },
+      "vn_list7": {
+        "observed_states": 96,
+        "legal_state_actions": 224,
+        "sampled_state_actions": 224,
+        "sampled_decisions": 65536
+      }
+    }
+  },
+  "checkpoint_sha256": "49b24019a18d6e1d5f38fc93227afbd0f68d48ece9ca3dbc82ac074320ff0f3d"
+}

@@ -1,0 +1,1129 @@
+{
+  "draw": 0,
+  "scenario_id": "s000",
+  "extra_delay": 21,
+  "seed": 0,
+  "selection": "first draw",
+  "commercial": {
+    "scenario": {
+      "ph_stock": 0,
+      "ph_requirement": 3,
+      "ph_warning": 1,
+      "vn_stock": 2,
+      "vn_claim": 2,
+      "transit": 5
+    },
+    "config": {
+      "lot_tonnes": 5000,
+      "external_initial_lots": 3,
+      "max_offer_lots": 2,
+      "max_listing_lots": 2,
+      "procurement_cap_lots": 3,
+      "reveal_day": 7,
+      "deadline_day": 21,
+      "horizon_day": 70,
+      "base_dispatch_days": 1,
+      "vn_price_per_tonne": 480,
+      "ph_landed_price_per_tonne": 500,
+      "vn_export_cost_per_tonne": 400,
+      "vn_storage_cost_per_signed_tonne": 5,
+      "ph_backlog_per_tonne_day": 12,
+      "ph_deadline_penalty_per_tonne": 700,
+      "ph_terminal_penalty_per_tonne": 800,
+      "vn_shortage_penalty_per_tonne": 900
+    },
+    "regime": "commercial",
+    "extra_delay": 21,
+    "decisions": [
+      {
+        "day": 0,
+        "stage": "vn_offer",
+        "actor": "VN",
+        "observation": {
+          "country": "VN",
+          "stage": "vn_offer",
+          "day": 0,
+          "regime": "commercial",
+          "extra_delay": 21,
+          "transit": 5,
+          "offer_lots": 0,
+          "signed_initial_lots": 0,
+          "signed_lots": 0,
+          "called_lots": 0,
+          "released_lots": 0,
+          "listed_lots": 0,
+          "legal_actions": [
+            0
+          ],
+          "pipeline": [],
+          "stock_lots": 2,
+          "free_lots": 2,
+          "claim_lots": null,
+          "sold_lots": 0,
+          "exported_lots": 0
+        },
+        "action": 0
+      },
+      {
+        "day": 0,
+        "stage": "ph_sign",
+        "actor": "PH",
+        "observation": {
+          "country": "PH",
+          "stage": "ph_sign",
+          "day": 0,
+          "regime": "commercial",
+          "extra_delay": 21,
+          "transit": 5,
+          "offer_lots": 0,
+          "signed_initial_lots": 0,
+          "signed_lots": 0,
+          "called_lots": 0,
+          "released_lots": 0,
+          "listed_lots": 0,
+          "legal_actions": [
+            0
+          ],
+          "pipeline": [],
+          "stock_lots": 0,
+          "warning": 1,
+          "requirement_lots": null,
+          "remaining_need_lots": null,
+          "ordered_lots": 0,
+          "ordinary_ordered_lots": 0,
+          "received_lots": 0,
+          "external_remaining_lots": 3
+        },
+        "action": 0
+      },
+      {
+        "day": 0,
+        "stage": "vn_list0",
+        "actor": "VN",
+        "observation": {
+          "country": "VN",
+          "stage": "vn_list0",
+          "day": 0,
+          "regime": "commercial",
+          "extra_delay": 21,
+          "transit": 5,
+          "offer_lots": 0,
+          "signed_initial_lots": 0,
+          "signed_lots": 0,
+          "called_lots": 0,
+          "released_lots": 0,
+          "listed_lots": 0,
+          "legal_actions": [
+            0,
+            1,
+            2
+          ],
+          "pipeline": [],
+          "stock_lots": 2,
+          "free_lots": 2,
+          "claim_lots": null,
+          "sold_lots": 0,
+          "exported_lots": 0
+        },
+        "action": 0
+      },
+      {
+        "day": 0,
+        "stage": "ph_order0",
+        "actor": "PH",
+        "observation": {
+          "country": "PH",
+          "stage": "ph_order0",
+          "day": 0,
+          "regime": "commercial",
+          "extra_delay": 21,
+          "transit": 5,
+          "offer_lots": 0,
+          "signed_initial_lots": 0,
+          "signed_lots": 0,
+          "called_lots": 0,
+          "released_lots": 0,
+          "listed_lots": 0,
+          "legal_actions": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "pipeline": [],
+          "stock_lots": 0,
+          "warning": 1,
+          "requirement_lots": null,
+          "remaining_need_lots": null,
+          "ordered_lots": 0,
+          "ordinary_ordered_lots": 0,
+          "received_lots": 0,
+          "external_remaining_lots": 3
+        },
+        "action": 3
+      },
+      {
+        "day": 7,
+        "stage": "ph_call7",
+        "actor": "PH",
+        "observation": {
+          "country": "PH",
+          "stage": "ph_call7",
+          "day": 7,
+          "regime": "commercial",
+          "extra_delay": 21,
+          "transit": 5,
+          "offer_lots": 0,
+          "signed_initial_lots": 0,
+          "signed_lots": 0,
+          "called_lots": 0,
+          "released_lots": 0,
+          "listed_lots": 0,
+          "legal_actions": [
+            0
+          ],
+          "pipeline": [
+            {
+              "lots": 3,
+              "eta": 27,
+              "dispatch_day": 22,
+              "status": "sold",
+              "channel": "ordinary",
+              "origin": "external"
+            }
+          ],
+          "stock_lots": 0,
+          "warning": 1,
+          "requirement_lots": 3,
+          "remaining_need_lots": 3,
+          "ordered_lots": 3,
+          "ordinary_ordered_lots": 3,
+          "received_lots": 0,
+          "external_remaining_lots": 0
+        },
+        "action": 0
+      },
+      {
+        "day": 7,
+        "stage": "vn_list7",
+        "actor": "VN",
+        "observation": {
+          "country": "VN",
+          "stage": "vn_list7",
+          "day": 7,
+          "regime": "commercial",
+          "extra_delay": 21,
+          "transit": 5,
+          "offer_lots": 0,
+          "signed_initial_lots": 0,
+          "signed_lots": 0,
+          "called_lots": 0,
+          "released_lots": 0,
+          "listed_lots": 0,
+          "legal_actions": [
+            0,
+            1,
+            2
+          ],
+          "pipeline": [],
+          "stock_lots": 2,
+          "free_lots": 2,
+          "claim_lots": 2,
+          "sold_lots": 0,
+          "exported_lots": 0
+        },
+        "action": 0
+      },
+      {
+        "day": 7,
+        "stage": "ph_order7",
+        "actor": "PH",
+        "observation": {
+          "country": "PH",
+          "stage": "ph_order7",
+          "day": 7,
+          "regime": "commercial",
+          "extra_delay": 21,
+          "transit": 5,
+          "offer_lots": 0,
+          "signed_initial_lots": 0,
+          "signed_lots": 0,
+          "called_lots": 0,
+          "released_lots": 0,
+          "listed_lots": 0,
+          "legal_actions": [
+            0
+          ],
+          "pipeline": [
+            {
+              "lots": 3,
+              "eta": 27,
+              "dispatch_day": 22,
+              "status": "sold",
+              "channel": "ordinary",
+              "origin": "external"
+            }
+          ],
+          "stock_lots": 0,
+          "warning": 1,
+          "requirement_lots": 3,
+          "remaining_need_lots": 3,
+          "ordered_lots": 3,
+          "ordinary_ordered_lots": 3,
+          "received_lots": 0,
+          "external_remaining_lots": 0
+        },
+        "action": 0
+      }
+    ],
+    "events": [
+      {
+        "event": "initial",
+        "day": 0,
+        "config": {
+          "lot_tonnes": 5000,
+          "external_initial_lots": 3,
+          "max_offer_lots": 2,
+          "max_listing_lots": 2,
+          "procurement_cap_lots": 3,
+          "reveal_day": 7,
+          "deadline_day": 21,
+          "horizon_day": 70,
+          "base_dispatch_days": 1,
+          "vn_price_per_tonne": 480,
+          "ph_landed_price_per_tonne": 500,
+          "vn_export_cost_per_tonne": 400,
+          "vn_storage_cost_per_signed_tonne": 5,
+          "ph_backlog_per_tonne_day": 12,
+          "ph_deadline_penalty_per_tonne": 700,
+          "ph_terminal_penalty_per_tonne": 800,
+          "vn_shortage_penalty_per_tonne": 900
+        },
+        "scenario": {
+          "ph_stock": 0,
+          "ph_requirement": 3,
+          "ph_warning": 1,
+          "vn_stock": 2,
+          "vn_claim": 2,
+          "transit": 5
+        },
+        "regime": "commercial",
+        "extra_delay": 21
+      },
+      {
+        "event": "decision",
+        "day": 0,
+        "stage": "vn_offer",
+        "actor": "VN",
+        "action": 0,
+        "legal_actions": [
+          0
+        ]
+      },
+      {
+        "event": "offer",
+        "day": 0,
+        "lots": 0
+      },
+      {
+        "event": "decision",
+        "day": 0,
+        "stage": "ph_sign",
+        "actor": "PH",
+        "action": 0,
+        "legal_actions": [
+          0
+        ]
+      },
+      {
+        "event": "sign",
+        "day": 0,
+        "lots": 0
+      },
+      {
+        "event": "decision",
+        "day": 0,
+        "stage": "vn_list0",
+        "actor": "VN",
+        "action": 0,
+        "legal_actions": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "event": "listing",
+        "day": 0,
+        "lots": 0
+      },
+      {
+        "event": "decision",
+        "day": 0,
+        "stage": "ph_order0",
+        "actor": "PH",
+        "action": 3,
+        "legal_actions": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "event": "sale",
+        "day": 0,
+        "id": 0,
+        "origin": "external",
+        "channel": "ordinary",
+        "lots": 3,
+        "order_day": 0,
+        "dispatch_day": 22,
+        "arrival_day": 27,
+        "status": "sold"
+      },
+      {
+        "event": "listing_expired",
+        "day": 0,
+        "unsold_lots": 0
+      },
+      {
+        "event": "reveal",
+        "day": 7,
+        "ph_requirement_lots": 3,
+        "vn_claim_lots": 2
+      },
+      {
+        "event": "consumption",
+        "day": 7,
+        "country": "PH",
+        "lots": 0
+      },
+      {
+        "event": "decision",
+        "day": 7,
+        "stage": "ph_call7",
+        "actor": "PH",
+        "action": 0,
+        "legal_actions": [
+          0
+        ]
+      },
+      {
+        "event": "call",
+        "day": 7,
+        "lots": 0,
+        "released_lots": 0
+      },
+      {
+        "event": "decision",
+        "day": 7,
+        "stage": "vn_list7",
+        "actor": "VN",
+        "action": 0,
+        "legal_actions": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "event": "listing",
+        "day": 7,
+        "lots": 0
+      },
+      {
+        "event": "decision",
+        "day": 7,
+        "stage": "ph_order7",
+        "actor": "PH",
+        "action": 0,
+        "legal_actions": [
+          0
+        ]
+      },
+      {
+        "event": "listing_expired",
+        "day": 7,
+        "unsold_lots": 0
+      },
+      {
+        "event": "consumption",
+        "day": 7,
+        "country": "VN",
+        "lots": 2
+      },
+      {
+        "event": "backlog_interval",
+        "day": 21,
+        "start_day": 7,
+        "end_day_exclusive": 21,
+        "outstanding_lots": 3
+      },
+      {
+        "event": "deadline",
+        "day": 21,
+        "outstanding_lots": 3
+      },
+      {
+        "event": "backlog_interval",
+        "day": 22,
+        "start_day": 21,
+        "end_day_exclusive": 22,
+        "outstanding_lots": 3
+      },
+      {
+        "event": "dispatch",
+        "day": 22,
+        "shipment_id": 0,
+        "origin": "external",
+        "lots": 3
+      },
+      {
+        "event": "backlog_interval",
+        "day": 27,
+        "start_day": 22,
+        "end_day_exclusive": 27,
+        "outstanding_lots": 3
+      },
+      {
+        "event": "arrival",
+        "day": 27,
+        "shipment_id": 0,
+        "origin": "external",
+        "lots": 3
+      },
+      {
+        "event": "consumption",
+        "day": 27,
+        "country": "PH",
+        "lots": 3
+      },
+      {
+        "event": "backlog_interval",
+        "day": 70,
+        "start_day": 27,
+        "end_day_exclusive": 70,
+        "outstanding_lots": 0
+      },
+      {
+        "event": "terminal",
+        "day": 70,
+        "outstanding_lots": 0
+      }
+    ],
+    "metrics": {
+      "ph_loss": 21600000,
+      "vn_reward": 0,
+      "vn_loss": 0,
+      "joint_loss": 21600000,
+      "ph_purchase_cost": 7500000,
+      "ph_tonne_days": 300000,
+      "ph_backlog_cost": 3600000,
+      "ph_deadline_shortage_tonnes": 15000,
+      "ph_deadline_penalty": 10500000,
+      "ph_terminal_shortage_tonnes": 0,
+      "ph_terminal_penalty": 0,
+      "ph_demand_tonnes": 15000,
+      "ph_served_tonnes": 15000,
+      "ph_leftover_tonnes": 0,
+      "ph_received_tonnes": 15000,
+      "ph_received_by_day21_tonnes": 0,
+      "ph_ordered_tonnes": 15000,
+      "ph_ordinary_ordered_tonnes": 15000,
+      "ph_standby_called_tonnes": 0,
+      "vn_signed_tonnes": 0,
+      "vn_called_tonnes": 0,
+      "vn_released_tonnes": 0,
+      "vn_sold_tonnes": 0,
+      "vn_exported_tonnes": 0,
+      "vn_receipts": 0,
+      "vn_export_cost": 0,
+      "vn_storage_cost": 0,
+      "vn_domestic_claim_tonnes": 10000,
+      "vn_domestic_served_tonnes": 10000,
+      "vn_domestic_shortage_tonnes": 0,
+      "vn_domestic_penalty": 0,
+      "vn_remaining_tonnes": 0,
+      "external_sold_tonnes": 15000,
+      "external_exported_tonnes": 15000,
+      "external_remaining_tonnes": 0,
+      "offered": 0,
+      "signed": 0,
+      "called": 0,
+      "ph_pre_order_tonnes": 15000,
+      "ph_post_order_tonnes": 0,
+      "ph_pre_ordered": 1,
+      "ph_post_ordered": 0,
+      "vn_net_proceeds": 0
+    },
+    "rewards": {
+      "PH": -21600000,
+      "VN": 0
+    },
+    "trace_id": "learned-0-commercial-d21-s000"
+  },
+  "standby": {
+    "scenario": {
+      "ph_stock": 0,
+      "ph_requirement": 3,
+      "ph_warning": 1,
+      "vn_stock": 2,
+      "vn_claim": 2,
+      "transit": 5
+    },
+    "config": {
+      "lot_tonnes": 5000,
+      "external_initial_lots": 3,
+      "max_offer_lots": 2,
+      "max_listing_lots": 2,
+      "procurement_cap_lots": 3,
+      "reveal_day": 7,
+      "deadline_day": 21,
+      "horizon_day": 70,
+      "base_dispatch_days": 1,
+      "vn_price_per_tonne": 480,
+      "ph_landed_price_per_tonne": 500,
+      "vn_export_cost_per_tonne": 400,
+      "vn_storage_cost_per_signed_tonne": 5,
+      "ph_backlog_per_tonne_day": 12,
+      "ph_deadline_penalty_per_tonne": 700,
+      "ph_terminal_penalty_per_tonne": 800,
+      "vn_shortage_penalty_per_tonne": 900
+    },
+    "regime": "standby",
+    "extra_delay": 21,
+    "decisions": [
+      {
+        "day": 0,
+        "stage": "vn_offer",
+        "actor": "VN",
+        "observation": {
+          "country": "VN",
+          "stage": "vn_offer",
+          "day": 0,
+          "regime": "standby",
+          "extra_delay": 21,
+          "transit": 5,
+          "offer_lots": 0,
+          "signed_initial_lots": 0,
+          "signed_lots": 0,
+          "called_lots": 0,
+          "released_lots": 0,
+          "listed_lots": 0,
+          "legal_actions": [
+            0,
+            1,
+            2
+          ],
+          "pipeline": [],
+          "stock_lots": 2,
+          "free_lots": 2,
+          "claim_lots": null,
+          "sold_lots": 0,
+          "exported_lots": 0
+        },
+        "action": 0
+      },
+      {
+        "day": 0,
+        "stage": "ph_sign",
+        "actor": "PH",
+        "observation": {
+          "country": "PH",
+          "stage": "ph_sign",
+          "day": 0,
+          "regime": "standby",
+          "extra_delay": 21,
+          "transit": 5,
+          "offer_lots": 0,
+          "signed_initial_lots": 0,
+          "signed_lots": 0,
+          "called_lots": 0,
+          "released_lots": 0,
+          "listed_lots": 0,
+          "legal_actions": [
+            0
+          ],
+          "pipeline": [],
+          "stock_lots": 0,
+          "warning": 1,
+          "requirement_lots": null,
+          "remaining_need_lots": null,
+          "ordered_lots": 0,
+          "ordinary_ordered_lots": 0,
+          "received_lots": 0,
+          "external_remaining_lots": 3
+        },
+        "action": 0
+      },
+      {
+        "day": 0,
+        "stage": "vn_list0",
+        "actor": "VN",
+        "observation": {
+          "country": "VN",
+          "stage": "vn_list0",
+          "day": 0,
+          "regime": "standby",
+          "extra_delay": 21,
+          "transit": 5,
+          "offer_lots": 0,
+          "signed_initial_lots": 0,
+          "signed_lots": 0,
+          "called_lots": 0,
+          "released_lots": 0,
+          "listed_lots": 0,
+          "legal_actions": [
+            0,
+            1,
+            2
+          ],
+          "pipeline": [],
+          "stock_lots": 2,
+          "free_lots": 2,
+          "claim_lots": null,
+          "sold_lots": 0,
+          "exported_lots": 0
+        },
+        "action": 0
+      },
+      {
+        "day": 0,
+        "stage": "ph_order0",
+        "actor": "PH",
+        "observation": {
+          "country": "PH",
+          "stage": "ph_order0",
+          "day": 0,
+          "regime": "standby",
+          "extra_delay": 21,
+          "transit": 5,
+          "offer_lots": 0,
+          "signed_initial_lots": 0,
+          "signed_lots": 0,
+          "called_lots": 0,
+          "released_lots": 0,
+          "listed_lots": 0,
+          "legal_actions": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "pipeline": [],
+          "stock_lots": 0,
+          "warning": 1,
+          "requirement_lots": null,
+          "remaining_need_lots": null,
+          "ordered_lots": 0,
+          "ordinary_ordered_lots": 0,
+          "received_lots": 0,
+          "external_remaining_lots": 3
+        },
+        "action": 3
+      },
+      {
+        "day": 7,
+        "stage": "ph_call7",
+        "actor": "PH",
+        "observation": {
+          "country": "PH",
+          "stage": "ph_call7",
+          "day": 7,
+          "regime": "standby",
+          "extra_delay": 21,
+          "transit": 5,
+          "offer_lots": 0,
+          "signed_initial_lots": 0,
+          "signed_lots": 0,
+          "called_lots": 0,
+          "released_lots": 0,
+          "listed_lots": 0,
+          "legal_actions": [
+            0
+          ],
+          "pipeline": [
+            {
+              "lots": 3,
+              "eta": 27,
+              "dispatch_day": 22,
+              "status": "sold",
+              "channel": "ordinary",
+              "origin": "external"
+            }
+          ],
+          "stock_lots": 0,
+          "warning": 1,
+          "requirement_lots": 3,
+          "remaining_need_lots": 3,
+          "ordered_lots": 3,
+          "ordinary_ordered_lots": 3,
+          "received_lots": 0,
+          "external_remaining_lots": 0
+        },
+        "action": 0
+      },
+      {
+        "day": 7,
+        "stage": "vn_list7",
+        "actor": "VN",
+        "observation": {
+          "country": "VN",
+          "stage": "vn_list7",
+          "day": 7,
+          "regime": "standby",
+          "extra_delay": 21,
+          "transit": 5,
+          "offer_lots": 0,
+          "signed_initial_lots": 0,
+          "signed_lots": 0,
+          "called_lots": 0,
+          "released_lots": 0,
+          "listed_lots": 0,
+          "legal_actions": [
+            0,
+            1,
+            2
+          ],
+          "pipeline": [],
+          "stock_lots": 2,
+          "free_lots": 2,
+          "claim_lots": 2,
+          "sold_lots": 0,
+          "exported_lots": 0
+        },
+        "action": 0
+      },
+      {
+        "day": 7,
+        "stage": "ph_order7",
+        "actor": "PH",
+        "observation": {
+          "country": "PH",
+          "stage": "ph_order7",
+          "day": 7,
+          "regime": "standby",
+          "extra_delay": 21,
+          "transit": 5,
+          "offer_lots": 0,
+          "signed_initial_lots": 0,
+          "signed_lots": 0,
+          "called_lots": 0,
+          "released_lots": 0,
+          "listed_lots": 0,
+          "legal_actions": [
+            0
+          ],
+          "pipeline": [
+            {
+              "lots": 3,
+              "eta": 27,
+              "dispatch_day": 22,
+              "status": "sold",
+              "channel": "ordinary",
+              "origin": "external"
+            }
+          ],
+          "stock_lots": 0,
+          "warning": 1,
+          "requirement_lots": 3,
+          "remaining_need_lots": 3,
+          "ordered_lots": 3,
+          "ordinary_ordered_lots": 3,
+          "received_lots": 0,
+          "external_remaining_lots": 0
+        },
+        "action": 0
+      }
+    ],
+    "events": [
+      {
+        "event": "initial",
+        "day": 0,
+        "config": {
+          "lot_tonnes": 5000,
+          "external_initial_lots": 3,
+          "max_offer_lots": 2,
+          "max_listing_lots": 2,
+          "procurement_cap_lots": 3,
+          "reveal_day": 7,
+          "deadline_day": 21,
+          "horizon_day": 70,
+          "base_dispatch_days": 1,
+          "vn_price_per_tonne": 480,
+          "ph_landed_price_per_tonne": 500,
+          "vn_export_cost_per_tonne": 400,
+          "vn_storage_cost_per_signed_tonne": 5,
+          "ph_backlog_per_tonne_day": 12,
+          "ph_deadline_penalty_per_tonne": 700,
+          "ph_terminal_penalty_per_tonne": 800,
+          "vn_shortage_penalty_per_tonne": 900
+        },
+        "scenario": {
+          "ph_stock": 0,
+          "ph_requirement": 3,
+          "ph_warning": 1,
+          "vn_stock": 2,
+          "vn_claim": 2,
+          "transit": 5
+        },
+        "regime": "standby",
+        "extra_delay": 21
+      },
+      {
+        "event": "decision",
+        "day": 0,
+        "stage": "vn_offer",
+        "actor": "VN",
+        "action": 0,
+        "legal_actions": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "event": "offer",
+        "day": 0,
+        "lots": 0
+      },
+      {
+        "event": "decision",
+        "day": 0,
+        "stage": "ph_sign",
+        "actor": "PH",
+        "action": 0,
+        "legal_actions": [
+          0
+        ]
+      },
+      {
+        "event": "sign",
+        "day": 0,
+        "lots": 0
+      },
+      {
+        "event": "decision",
+        "day": 0,
+        "stage": "vn_list0",
+        "actor": "VN",
+        "action": 0,
+        "legal_actions": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "event": "listing",
+        "day": 0,
+        "lots": 0
+      },
+      {
+        "event": "decision",
+        "day": 0,
+        "stage": "ph_order0",
+        "actor": "PH",
+        "action": 3,
+        "legal_actions": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "event": "sale",
+        "day": 0,
+        "id": 0,
+        "origin": "external",
+        "channel": "ordinary",
+        "lots": 3,
+        "order_day": 0,
+        "dispatch_day": 22,
+        "arrival_day": 27,
+        "status": "sold"
+      },
+      {
+        "event": "listing_expired",
+        "day": 0,
+        "unsold_lots": 0
+      },
+      {
+        "event": "reveal",
+        "day": 7,
+        "ph_requirement_lots": 3,
+        "vn_claim_lots": 2
+      },
+      {
+        "event": "consumption",
+        "day": 7,
+        "country": "PH",
+        "lots": 0
+      },
+      {
+        "event": "decision",
+        "day": 7,
+        "stage": "ph_call7",
+        "actor": "PH",
+        "action": 0,
+        "legal_actions": [
+          0
+        ]
+      },
+      {
+        "event": "call",
+        "day": 7,
+        "lots": 0,
+        "released_lots": 0
+      },
+      {
+        "event": "decision",
+        "day": 7,
+        "stage": "vn_list7",
+        "actor": "VN",
+        "action": 0,
+        "legal_actions": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "event": "listing",
+        "day": 7,
+        "lots": 0
+      },
+      {
+        "event": "decision",
+        "day": 7,
+        "stage": "ph_order7",
+        "actor": "PH",
+        "action": 0,
+        "legal_actions": [
+          0
+        ]
+      },
+      {
+        "event": "listing_expired",
+        "day": 7,
+        "unsold_lots": 0
+      },
+      {
+        "event": "consumption",
+        "day": 7,
+        "country": "VN",
+        "lots": 2
+      },
+      {
+        "event": "backlog_interval",
+        "day": 21,
+        "start_day": 7,
+        "end_day_exclusive": 21,
+        "outstanding_lots": 3
+      },
+      {
+        "event": "deadline",
+        "day": 21,
+        "outstanding_lots": 3
+      },
+      {
+        "event": "backlog_interval",
+        "day": 22,
+        "start_day": 21,
+        "end_day_exclusive": 22,
+        "outstanding_lots": 3
+      },
+      {
+        "event": "dispatch",
+        "day": 22,
+        "shipment_id": 0,
+        "origin": "external",
+        "lots": 3
+      },
+      {
+        "event": "backlog_interval",
+        "day": 27,
+        "start_day": 22,
+        "end_day_exclusive": 27,
+        "outstanding_lots": 3
+      },
+      {
+        "event": "arrival",
+        "day": 27,
+        "shipment_id": 0,
+        "origin": "external",
+        "lots": 3
+      },
+      {
+        "event": "consumption",
+        "day": 27,
+        "country": "PH",
+        "lots": 3
+      },
+      {
+        "event": "backlog_interval",
+        "day": 70,
+        "start_day": 27,
+        "end_day_exclusive": 70,
+        "outstanding_lots": 0
+      },
+      {
+        "event": "terminal",
+        "day": 70,
+        "outstanding_lots": 0
+      }
+    ],
+    "metrics": {
+      "ph_loss": 21600000,
+      "vn_reward": 0,
+      "vn_loss": 0,
+      "joint_loss": 21600000,
+      "ph_purchase_cost": 7500000,
+      "ph_tonne_days": 300000,
+      "ph_backlog_cost": 3600000,
+      "ph_deadline_shortage_tonnes": 15000,
+      "ph_deadline_penalty": 10500000,
+      "ph_terminal_shortage_tonnes": 0,
+      "ph_terminal_penalty": 0,
+      "ph_demand_tonnes": 15000,
+      "ph_served_tonnes": 15000,
+      "ph_leftover_tonnes": 0,
+      "ph_received_tonnes": 15000,
+      "ph_received_by_day21_tonnes": 0,
+      "ph_ordered_tonnes": 15000,
+      "ph_ordinary_ordered_tonnes": 15000,
+      "ph_standby_called_tonnes": 0,
+      "vn_signed_tonnes": 0,
+      "vn_called_tonnes": 0,
+      "vn_released_tonnes": 0,
+      "vn_sold_tonnes": 0,
+      "vn_exported_tonnes": 0,
+      "vn_receipts": 0,
+      "vn_export_cost": 0,
+      "vn_storage_cost": 0,
+      "vn_domestic_claim_tonnes": 10000,
+      "vn_domestic_served_tonnes": 10000,
+      "vn_domestic_shortage_tonnes": 0,
+      "vn_domestic_penalty": 0,
+      "vn_remaining_tonnes": 0,
+      "external_sold_tonnes": 15000,
+      "external_exported_tonnes": 15000,
+      "external_remaining_tonnes": 0,
+      "offered": 0,
+      "signed": 0,
+      "called": 0,
+      "ph_pre_order_tonnes": 15000,
+      "ph_post_order_tonnes": 0,
+      "ph_pre_ordered": 1,
+      "ph_post_ordered": 0,
+      "vn_net_proceeds": 0
+    },
+    "rewards": {
+      "PH": -21600000,
+      "VN": 0
+    },
+    "trace_id": "learned-0-standby-d21-s000"
+  }
+}

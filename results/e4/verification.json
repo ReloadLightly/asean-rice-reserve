@@ -1,0 +1,32 @@
+{
+  "verified": true,
+  "engineering": false,
+  "protocol_commit": "5be580a",
+  "verified_case_rows": 3072,
+  "verified_by_seed_rows": 1080,
+  "verified_summary_rows": 360,
+  "held_out_draws": 1024,
+  "unique_scenarios": 64,
+  "independently_checked_shipments": 3737,
+  "independently_checked_national_rewards": 6144,
+  "metrics_per_trace": 43,
+  "verified_checkpoints": 10,
+  "reconstruction": "Primitive seven actions, origin inventory reservations, distinct dispatch/arrival events, cumulative demand, and own national objectives; no simulator imports",
+  "source_sha256": {
+    "e4/PROTOCOL.md": "4aa19892357298ae69277ca320a4dccdd3bbfc7559bab181ef293683d972674c",
+    "e4/env.py": "a4c12d661c358deed16ede8b996b2000bea93f29325bde6a448704ca37ded68c",
+    "e4/train.py": "2205aaaca2c3a934cab5c65df962500d8af56129f6ad5debb192f49045ac21c4",
+    "e4/evaluate.py": "153db4fe11ce160a3382de13d721604a833d9a1e73dd1eab011976693ff5bf66",
+    "e4/report.py": "3803f8f25ed90739f92d593fe908505e6bc68915da2868dd4f22c671021e70e2",
+    "e4/verify.py": "14e6b28b1565d0a5b4738eb864826261231ca87628b322fd387abf1ca46ef7e5"
+  },
+  "input_sha256": {
+    "evaluation_manifest.json": "512900480d9e749002c098e5288d7a13a4d2e354a3d8a88ca79c0a249157ee27",
+    "scenarios.csv": "06147bb2bf8ee1b0246c681d644125f38b7b149c2790e9ea0285806367ee1f1d",
+    "cases.csv": "54da81d3e919d6238aa9c7503a4b1e7c1b2edefddceb66726464e773091f2a95",
+    "traces.jsonl.gz": "73c3902da794e342172be17d6015ba99850c7a12dec2b8b35a11edb9e2511146",
+    "by_seed.csv": "696e3cd88435b1cfde7cc8bfb752db5b4db5c6ccb6599112a26202be7508e649",
+    "summary.csv": "cbc9ffcd5548bdcd4f724c2f0cd6a0cb9b0572bed8b88b89c38fc33e2a269a16",
+    "matched_episode.json": "a1f8163a4d3937eb91131017591f4215822decfa1a22a551cfd4b0d223bbc7c3"
+  }
+}

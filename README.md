@@ -1,6 +1,6 @@
 # Can governments insure one another with rice promises?
 
-**ASEAN Rice Reserve · Three experiments with autonomous governments**
+**ASEAN Rice Reserve · Four experiments with autonomous governments**
 
 ## Abstract
 
@@ -9,6 +9,8 @@ When national governments control rice stocks and face uncertain harvests, does 
 **Follow-up (E2).** The action probabilities underneath those fixed decisions do respond to scarcity and commitments. Against a control that samples the same ordinary trading tendencies using only legal choices, the five advance policies reduced regional unmet demand by **1.25 tonnes per season**, about 0.011% of the control mean. The spot estimate was **0.21 tonnes more** unmet demand, with an interval spanning zero. Most of the improvement over deterministic execution came from sampling itself. [E2 results and decision figure](#8-do-the-governments-use-information-when-they-sample-their-actions)
 
 **Learning when to buy (E3).** Training only the final buyer on its national reward improved Indonesia’s and Thailand’s purchasing decisions. The two countries saved on unnecessary imports and left more rice with their suppliers. Across all three focal roles, the share of consequential decisions that were nationally optimal rose from **60.4% to 96.1%** with familiar partners. The gains carried over to new pairings of familiar partners. With entirely held-out partners, only the Philippines received offers and its archived buyer was already optimal. [E3 results](#9-can-one-government-learn-when-to-buy)
+
+**Standby procurement (E4).** A Vietnamese standby agreement can save the Philippines time when a call beats an ordinary order placed before the shock. At 42 extra days of commercial handling, a stock-and-arrivals rule saved **64,771 tonne-days** per season and the learned governments saved **10,145** on average. The five-seed interval for the learned saving included zero. Vietnam sometimes gained sales and met its own needs, but calls on stock its households needed were costly. [E4 comparison and shipment replay](#10-does-a-standby-rice-agreement-shorten-the-philippine-wait)
 
 ## 1. Motivation and institutional grounding
 
@@ -255,7 +257,63 @@ bash e3/reproduce.sh artifacts/e3-reproduction
 
 All 66 repository tests passed. A second settlement implementation independently reproduced the 612 population outcome rows across 36 contexts, and the E1 and E2 archive hashes matched their published certificates. [Verification](results/e3/audit.json) · [Run and data guide](e3/README.md) · [Full country, lineup and treatment results](results/e3/evaluation.csv) · [Matched season with all three national accounts](results/e3/matched_season.json).
 
-## 10. Reproduce and inspect E1
+## 10. Does a standby rice agreement shorten the Philippine wait?
+
+The EAERR pilot supplies an observed case. Following Typhoon Ketsana in September 2009, the Philippines invoked a 10,000-tonne Vietnamese agreement in February 2010. The study reports completed delivery in March. Separately, the Philippine National Food Authority held a commercial tender on November 4, 2009 for 250,000 metric tonnes of the following year’s requirements. The tender followed Ketsana and preceded the February call. The stated January–April 2010 arrival window was a schedule and the report preceded award. Neither source gives a matched ordinary delivery time. E4 uses the pilot quantity to set the maximum standby commitment and the reported Vinafoods bid of $480/t as a common price assumption. Every day count in the comparison is synthetic. [Regional Food Security Study, p. 13](https://openjicareport.jica.go.jp/pdf/12145538.pdf#page=18) · [Contemporaneous tender report](https://www.philstar.com/business/2009/11/05/520027/nfa-holds-tender-250000-metric-tons-rice-imports).
+
+Vietnam and the Philippines each learn their own policy through repeated procurement seasons. Both markets permit commercial orders on day 0, before need is known, and on day 7, when emergency need falls due. Vietnam chooses how much stock to list alongside a finite outside supplier. The standby regime adds a voluntary Vietnamese offer, a Philippine signature, and a later choice to call any signed lots. Each sold tonne is set aside immediately. Dispatch occurs one day after a call or after one day plus the specified commercial delay for an ordinary order. Each shipment then sails for the same five or nine days on that season’s transport path. When the extra delay is zero, equivalent orders arrive together.
+
+The Philippines pays the same landed price on both channels and seeks to minimize procurement costs, waiting time and unmet demand. Vietnam earns net sale proceeds and bears the costs of earmarking rice and missing domestic demand. Each government learns from its own terminal payoff by averaging returns to its chosen actions. Five independent training seeds per regime each receive 65,536 seasons. A fixed ordering rule uses stocks, warnings and expected arrivals. All policies face the same 1,024 held-out draws at each of the four commercial delays. [Prices, national objectives, information and seed rules](e4/PROTOCOL.md).
+
+Our primary measure adds the Philippine tonnes still outstanding at the end of each day from day 7 through day 69. For example, if 1,000 tonnes are due on day 7 and arrive on day 10, the backlog is 1,000 tonnes on days 7, 8 and 9. The shipment contributes **3,000 tonne-days**. A government that never orders rice continues to accumulate waiting time. We also measure unmet tonnes on day 21, after that day’s arrivals.
+
+**Waiting for rice.** At 21 and 42 extra days of commercial handling, standby shortened the average wait under both policy methods. The fixed rule saved 25,908 and 64,771 tonne-days per season. The learned governments saved 4,088 and 10,145. Across five independent training seeds, the interval for the learned effect included both a longer and a shorter wait at every delay.
+
+| Extra commercial days | Learned commercial-only wait | Learned standby wait | Learned tonne-days saved [95% seed interval] | Rule tonne-days saved |
+|---|---:|---:|---:|---:|
+| 0 | 19,214 | 20,389 | −1,175 [−5,091, 2,742] | −8,003 |
+| 7 | 67,932 | 66,489 | 1,442 [−723, 3,608] | 0 |
+| 21 | 185,920 | 181,832 | 4,088 [−9,501, 17,677] | 25,908 |
+| 42 | 348,314 | 338,170 | 10,145 [−5,438, 25,727] | 64,771 |
+
+![Philippine tonne-days saved by standby at four commercial handling delays, with individual training seeds, mean, seed intervals and fixed ordering rule](figures/e4_wait.svg)
+
+**Figure 6.** Higher means less waiting under standby. Each point compares the same 1,024 seasons across regimes. At 42 days the paired scenario standard error was 528 tonne-days for the learned comparison. The much wider interval in the figure measures variation across training seeds.
+
+The rule shows why advance commercial orders matter. A day-0 ordinary order gets a seven-day head start on a day-7 call. With equal handling times the rule sometimes deferred an order and made households wait longer. At seven extra commercial days the two orders arrived together, so the rule changed purchasing costs without changing waiting time. At 21 or 42 extra days the call beat the early commercial order by 14 or 35 days. In both cases the rule cut day-21 unmet need by 1,851 t per season and preserved Vietnam’s domestic supply. Vietnam nevertheless lost about $62,000 in net proceeds per season through fewer sales and the cost of holding signed rice. [Outcomes for both methods](results/e4/summary.csv).
+
+**National accounts and uptake.** Each entry below is a mean per season for the learned governments. Arrows run from commercial-only to standby. The three rates are percentages of all standby-regime seasons. All outstanding Philippine demand was eventually served by day 70 in both methods and regimes.
+
+| Extra days | PH unmet on day 21 (t) | PH purchases incl. freight ($m) | VN domestic shortage (t) | VN net proceeds ($000) | Offered / signed / called |
+|---|---:|---:|---:|---:|---:|
+| 0 | 0 → 0 | 4.498 → 4.569 | 0 → 40 | 51.6 → 61.8 | 30.1% / 11.6% / 2.8% |
+| 7 | 478 → 425 | 4.630 → 4.794 | 0 → 58 | 53.0 → 51.8 | 10.0% / 4.9% / 2.4% |
+| 21 | 7,388 → 7,202 | 4.099 → 4.168 | 0 → 97 | 139.5 → 144.3 | 5.0% / 5.0% / 3.7% |
+| 42 | 7,388 → 7,202 | 3.951 → 4.047 | 0 → 97 | 179.3 → 179.2 | 5.0% / 5.0% / 3.7% |
+
+At 42 days, Philippine national loss fell by $155,000 per season on average. Vietnam earned nearly the same net proceeds, but the domestic shortage penalty reduced its national payoff by $87,090. Both national-objective intervals span zero. At each of the two longest delays, only one of the five learned pairs made any calls. At 42 days the other four pairs saved 5,212 tonne-days on average through changes in ordinary procurement alone. Separately trained commercial ordering and listing policies can differ even in seasons without a contract. The tables therefore measure the effect of making standby available to learning governments. [Per-seed decisions and uncertainty](results/e4/by_seed.csv).
+
+**When interests aligned or diverged.** At 42 days there were 190 calls across 5,120 paired seed–seasons. In 91 of them Vietnam began with one lot above its eventual domestic claim. Across those called seasons the Philippines saved 157,692 tonne-days on average, Vietnam gained $207,967 in average national payoff and had no extra domestic shortage. Both national objectives improved together in 53 of those 91 comparisons. In the other 38, Vietnam could have sold the same rice commercially and the standby sale added $25,000 in carrying costs. In the other 99 calls Vietnam began with exactly enough for its own claim. The Philippines saved 162,626 tonne-days on average. Vietnam gained $375,000 in net proceeds but left 5,000 domestic tonnes unmet in each case, reducing its national payoff by $4.125m. Vietnam learned its domestic claim only after signing. These comparisons describe the seasons the learned pair selected for a call. The choice to call was endogenous, and one training seed supplied all 190 calls at this delay. Across the full panel, the five-seed intervals for both national objectives included zero at every delay. [Called seasons and paired outcomes](results/e4/called_seasons.csv) · [All seasons by opening stocks and needs](results/e4/subgroups.csv).
+
+**Matched season.** The prespecified seed-0 pair never called at 21 extra days, so the selection rule returned the first held-out draw. On day 0 Vietnam saw 10,000 t in stock and did not yet know its domestic claim. It offered and listed zero. The Philippines saw empty stores, a high warning and a five-day sailing time. It ordered 15,000 t from the outside supplier. On day 7 the Philippines learned it needed all 15,000 t and could see its order was due on day 27. It placed no further order. Vietnam learned that its own claim was 10,000 t and retained the stock to meet it. In both regimes the outside shipment dispatched on day 22, arrived on day 27 and cost $7.5m. The 20-day wait on 15,000 t totaled **300,000 tonne-days**. Vietnam had zero net proceeds and zero shortage. [Actions, observations and shipment ledger](results/e4/matched_episode.json).
+
+**Scope and checks.** The two channels share ships’ transit times and prices, and an outside supplier can cover up to 15,000 t. Governments know the delay setting in advance. Rice has no terminal resale value, and the Philippines pays no option premium. Different storage costs, risk, procurement practices or compensation could change Vietnam’s incentive to offer. Five training seeds show substantial variation in whether a government participates. All 100 repository tests passed. A separate ledger reconstruction verified 3,737 shipments across 3,072 distinct policy–scenario traces, including national rewards, deadlines and daily backlogs. The equal-speed test makes equivalent 5,000 t purchases on day 7 through both channels. Both dispatch on day 8, arrive on day 17, and contribute 50,000 tonne-days. [Independent audit](results/e4/verification.json) · [Accounting and timing tests](tests/test_e4_env.py).
+
+Reproduce E4 with the existing local CPU environment.
+
+```bash
+bash e4/reproduce.sh artifacts/e4-reproduction
+```
+
+Replay the published matched season and inspect what each government knew at each decision.
+
+```bash
+.venv310/bin/python -m e4.episode --output results/e4
+```
+
+[Data and run guide](e4/README.md) · [Paired outcomes by training seed](results/e4/by_seed.csv) · [Independent shipment audit](results/e4/verification.json).
+
+## 11. Reproduce and inspect E1
 
 Python 3.10.12 was used in the WSL checkout. The implementation uses CPU PyTorch only; this Codex-assisted workflow requires no paid model APIs, model credentials or hosted compute. Dependencies are pinned in [pyproject.toml](pyproject.toml), and executed versions and source hashes are in the manifest. Install a CPU wheel in a fresh environment:
 
